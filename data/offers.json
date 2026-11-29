@@ -1,45 +1,148 @@
 {
-    "updated":  "2026-11-26",
+    "updated":  "2026-11-29",
     "items":  {
                   "p1795000000005":  {
-                                         "datum":  "2026-11-26",
+                                         "datum":  "2026-11-29",
                                          "bestes":  {
 
                                                     },
-                                         "angebote":  {
-
-                                                      }
+                                         "angebote":  [
+                                                          {
+                                                              "shop":  "CB Elektrohaus OHG",
+                                                              "url":  "https://www.google.de/search?q=Comfee+Mobile+Klimaanlage+4-in-1+12000+BTU\u0026udm=28\u0026hl=de\u0026gl=de",
+                                                              "titel":  "Comfee Mobile 12000 Klimagerät",
+                                                              "preis":  419.39,
+                                                              "versand":  null,
+                                                              "gesamt":  419.39,
+                                                              "zustand":  "neu",
+                                                              "land":  "DE",
+                                                              "quelle":  "suchtreffer",
+                                                              "vertrauen":  "unbekannt",
+                                                              "hinweis":  "Über Google Shopping, Stand 2026-11-29, nicht sicher das 4-in-1 B0DXZ45LKG; Amazon zurzeit nicht verfügbar",
+                                                              "zaehlt":  false,
+                                                              "modell":  true
+                                                          },
+                                                          {
+                                                              "shop":  "Lehmann-Kauf",
+                                                              "url":  "https://www.google.de/search?q=Comfee+Mobile+Klimaanlage+4-in-1+12000+BTU\u0026udm=28\u0026hl=de\u0026gl=de",
+                                                              "titel":  "Comfee PAC 12000 Mobiles Klimagerät",
+                                                              "preis":  470.19,
+                                                              "versand":  null,
+                                                              "gesamt":  470.19,
+                                                              "zustand":  "neu",
+                                                              "land":  "DE",
+                                                              "quelle":  "suchtreffer",
+                                                              "vertrauen":  "unbekannt",
+                                                              "hinweis":  "Über Google Shopping, Stand 2026-11-29, nicht sicher das 4-in-1 B0DXZ45LKG",
+                                                              "zaehlt":  false,
+                                                              "modell":  true
+                                                          }
+                                                      ]
                                      },
                   "p1795000000002":  {
-                                         "datum":  "2026-11-26",
+                                         "datum":  "2026-11-29",
                                          "bestes":  {
 
                                                     },
-                                         "angebote":  {
-
-                                                      }
+                                         "angebote":  [
+                                                          {
+                                                              "shop":  "Amazon.de (ähnliches Angebot)",
+                                                              "url":  "https://www.google.de/search?q=Fretta+Entsafter+Slow+Juicer+Edelstahl\u0026udm=28\u0026hl=de\u0026gl=de",
+                                                              "titel":  "Fretta Slow Juicer Entsafter Gemüse und Obst Testsieger Edelstahl | BPA-frei, 200W, 76mm",
+                                                              "preis":  84.99,
+                                                              "versand":  null,
+                                                              "gesamt":  84.99,
+                                                              "zustand":  "neu",
+                                                              "land":  "DE",
+                                                              "quelle":  "suchtreffer",
+                                                              "vertrauen":  "unbekannt",
+                                                              "hinweis":  "Über Google Shopping, Stand 2026-11-29, nicht sicher dieselbe ASIN B0DJ88C13C",
+                                                              "zaehlt":  false,
+                                                              "modell":  true
+                                                          },
+                                                          {
+                                                              "shop":  "Amazon.de (Verkäufer Fretta-EU)",
+                                                              "url":  "https://www.amazon.de/dp/B0DJ88C13C",
+                                                              "titel":  "Fretta Slow Juicer Juicer Vegetable and Fruit Test Winner Stainless Steel",
+                                                              "preis":  89.99,
+                                                              "versand":  0,
+                                                              "gesamt":  89.99,
+                                                              "zustand":  "neu",
+                                                              "land":  "DE",
+                                                              "quelle":  "geprueft",
+                                                              "vertrauen":  "unbekannt",
+                                                              "hinweis":  "Amazon-Produktseite, Stand 2026-11-29: Verkäufer Fretta-EU (Bewertung nicht geprüft), Produkt 4,4 Sterne / 870 Bewertungen, noch 17 Stück",
+                                                              "zaehlt":  false,
+                                                              "modell":  true
+                                                          }
+                                                      ]
                                      },
                   "nox-at10-12k-2026":  {
-                                            "datum":  "2026-11-26",
+                                            "datum":  "2026-11-29",
                                             "bestes":  {
-                                                           "shop":  "Irinasport (Marktplatz)",
-                                                           "url":  "https://www.billiger.de/pricelist/5414056167-nox-xtreme-nox-at10-genius-12k-alum-xtrem-by-agustin-tapia-2026",
-                                                           "titel":  "Nox At10 Genius 12k Alum Xtrem 2026by Agustin Tapia Padelschläger Beige",
-                                                           "preis":  243,
+                                                           "shop":  "Deporvillage",
+                                                           "url":  "https://www.billiger.de/pricelist/5414056167-nox-xtreme-nox-at10-genius-12k-alum-xtrem-2026",
+                                                           "titel":  "Nox AT10 Luxury Genius 12K Alum XTREM 2026 x Agustín Tapia Padel-Schläger",
+                                                           "preis":  207.95,
                                                            "versand":  0,
-                                                           "gesamt":  243,
+                                                           "gesamt":  207.95,
                                                            "zustand":  "neu",
-                                                           "land":  "DE",
+                                                           "land":  "ES",
                                                            "quelle":  "geprueft",
                                                            "vertrauen":  "bekannt",
-                                                           "hinweis":  "Über billiger.de, Stand 2026-11-26, 22.212 Bewertungen",
+                                                           "hinweis":  "Über billiger.de, Stand 2026-11-29, 1.090 Bewertungen, Lieferzeit im Shop prüfen",
                                                            "zaehlt":  true,
                                                            "modell":  true
                                                        },
                                             "angebote":  [
                                                              {
+                                                                 "shop":  "Deporvillage",
+                                                                 "url":  "https://www.billiger.de/pricelist/5414056167-nox-xtreme-nox-at10-genius-12k-alum-xtrem-2026",
+                                                                 "titel":  "Nox AT10 Luxury Genius 12K Alum XTREM 2026 x Agustín Tapia Padel-Schläger",
+                                                                 "preis":  207.95,
+                                                                 "versand":  0,
+                                                                 "gesamt":  207.95,
+                                                                 "zustand":  "neu",
+                                                                 "land":  "ES",
+                                                                 "quelle":  "geprueft",
+                                                                 "vertrauen":  "bekannt",
+                                                                 "hinweis":  "Über billiger.de, Stand 2026-11-29, 1.090 Bewertungen, Lieferzeit im Shop prüfen",
+                                                                 "zaehlt":  true,
+                                                                 "modell":  true
+                                                             },
+                                                             {
+                                                                 "shop":  "MisterPadel.com",
+                                                                 "url":  "https://www.google.de/search?q=Nox+AT10+Genius+12K+Alum+Xtrem+2026\u0026udm=28\u0026hl=de\u0026gl=de",
+                                                                 "titel":  "Nox At10 Genius 12k Alum Xtreme Padel NOX Luxury Padel Racket - white",
+                                                                 "preis":  217.5,
+                                                                 "versand":  0,
+                                                                 "gesamt":  217.5,
+                                                                 "zustand":  "neu",
+                                                                 "land":  "IT",
+                                                                 "quelle":  "geprueft",
+                                                                 "vertrauen":  "bekannt",
+                                                                 "hinweis":  "Über Google Shopping, Stand 2026-11-29",
+                                                                 "zaehlt":  true,
+                                                                 "modell":  true
+                                                             },
+                                                             {
+                                                                 "shop":  "Tennispro.eu",
+                                                                 "url":  "https://www.google.de/search?q=Nox+AT10+Genius+12K+Alum+Xtrem+2026\u0026udm=28\u0026hl=de\u0026gl=de",
+                                                                 "titel":  "Padel Racket Nox At10 Genius 12K Alum Xtreme By Agustin Tapia 2026",
+                                                                 "preis":  232.95,
+                                                                 "versand":  0,
+                                                                 "gesamt":  232.95,
+                                                                 "zustand":  "neu",
+                                                                 "land":  "FR",
+                                                                 "quelle":  "geprueft",
+                                                                 "vertrauen":  "bekannt",
+                                                                 "hinweis":  "Über Google Shopping, Stand 2026-11-29",
+                                                                 "zaehlt":  true,
+                                                                 "modell":  true
+                                                             },
+                                                             {
                                                                  "shop":  "Irinasport (Marktplatz)",
-                                                                 "url":  "https://www.billiger.de/pricelist/5414056167-nox-xtreme-nox-at10-genius-12k-alum-xtrem-by-agustin-tapia-2026",
+                                                                 "url":  "https://www.billiger.de/pricelist/5414056167-nox-xtreme-nox-at10-genius-12k-alum-xtrem-2026",
                                                                  "titel":  "Nox At10 Genius 12k Alum Xtrem 2026by Agustin Tapia Padelschläger Beige",
                                                                  "preis":  243,
                                                                  "versand":  0,
@@ -48,126 +151,464 @@
                                                                  "land":  "DE",
                                                                  "quelle":  "geprueft",
                                                                  "vertrauen":  "bekannt",
-                                                                 "hinweis":  "Über billiger.de, Stand 2026-11-26, 22.212 Bewertungen",
+                                                                 "hinweis":  "Über billiger.de, Stand 2026-11-29, Kaufland-Marktplatz, 22.212 Bewertungen",
                                                                  "zaehlt":  true,
                                                                  "modell":  true
                                                              },
                                                              {
-                                                                 "shop":  "Shop unbekannt (billiger.de)",
-                                                                 "url":  "https://www.billiger.de/pricelist/5414056167-nox-xtreme-nox-at10-genius-12k-alum-xtrem-by-agustin-tapia-2026",
-                                                                 "titel":  "Nox At10 Genius 12k Alum Xtrem By Agustin Tapia 2026",
-                                                                 "preis":  229.95,
+                                                                 "shop":  "Smashinn.com",
+                                                                 "url":  "https://www.google.de/search?q=Nox+AT10+Genius+12K+Alum+Xtrem+2026\u0026udm=28\u0026hl=de\u0026gl=de",
+                                                                 "titel":  "Nox At10 Genius 12k Alum Xtrem 2026by Agustin Tapia Padelschläger Beige 360-375 gr",
+                                                                 "preis":  176.79,
+                                                                 "versand":  3.99,
+                                                                 "gesamt":  180.78,
+                                                                 "zustand":  "neu",
+                                                                 "land":  "ES",
+                                                                 "quelle":  "suchtreffer",
+                                                                 "vertrauen":  "bekannt",
+                                                                 "hinweis":  "Über Google Shopping, Stand 2026-11-29, nur mit 15 % Rabattcode (Code nicht angezeigt), ohne Code ca. 208 € + 3,99 €",
+                                                                 "zaehlt":  false,
+                                                                 "modell":  true
+                                                             },
+                                                             {
+                                                                 "shop":  "HYPExSTORE",
+                                                                 "url":  "https://www.google.de/search?q=Nox+AT10+Genius+12K+Alum+Xtrem+2026\u0026udm=28\u0026hl=de\u0026gl=de",
+                                                                 "titel":  "HYPExSTORE NOX AT10 12K ALUM XTREM 2026 TAPIA PADELSCHLÄGER RACKET / PRO PADEL",
+                                                                 "preis":  191.95,
                                                                  "versand":  0,
-                                                                 "gesamt":  229.95,
+                                                                 "gesamt":  191.95,
+                                                                 "zustand":  "neu",
+                                                                 "land":  "",
+                                                                 "quelle":  "geprueft",
+                                                                 "vertrauen":  "unbekannt",
+                                                                 "hinweis":  "Über Google Shopping, Stand 2026-11-29, unbekannter Shop, Sitz nicht geprüft",
+                                                                 "zaehlt":  false,
+                                                                 "modell":  false
+                                                             },
+                                                             {
+                                                                 "shop":  "PadelShop",
+                                                                 "url":  "https://www.google.de/search?q=Nox+AT10+Genius+12K+Alum+Xtrem+2026\u0026udm=28\u0026hl=de\u0026gl=de",
+                                                                 "titel":  "Nox AT10 GENIUS 12K ALUM Xtreme 2026 - Padelschläger - Fortgeschritten - Rund - Touch: Schwer",
+                                                                 "preis":  209.95,
+                                                                 "versand":  9.95,
+                                                                 "gesamt":  219.9,
                                                                  "zustand":  "neu",
                                                                  "land":  "DE",
                                                                  "quelle":  "geprueft",
                                                                  "vertrauen":  "unbekannt",
-                                                                 "hinweis":  "Über billiger.de, Stand 2026-11-26, Shopname nicht lesbar, 22 Bewertungen",
+                                                                 "hinweis":  "Über Google Shopping, Stand 2026-11-29, Shopbewertung nicht geprüft",
+                                                                 "zaehlt":  false,
+                                                                 "modell":  true
+                                                             },
+                                                             {
+                                                                 "shop":  "Amazon.de",
+                                                                 "url":  "https://www.google.de/search?q=Nox+AT10+Genius+12K+Alum+Xtrem+2026\u0026udm=28\u0026hl=de\u0026gl=de",
+                                                                 "titel":  "Nox AT10 Genius 12K Alum Xtrem 2026 Padelschläger",
+                                                                 "preis":  219.95,
+                                                                 "versand":  null,
+                                                                 "gesamt":  219.95,
+                                                                 "zustand":  "neu",
+                                                                 "land":  "DE",
+                                                                 "quelle":  "geprueft",
+                                                                 "vertrauen":  "unbekannt",
+                                                                 "hinweis":  "Über Google Shopping, Stand 2026-11-29, Verkäufer nicht geprüft",
                                                                  "zaehlt":  false,
                                                                  "modell":  true
                                                              }
                                                          ]
                                         },
                   "p1795000000004":  {
-                                         "datum":  "2026-11-26",
+                                         "datum":  "2026-11-29",
                                          "bestes":  {
 
                                                     },
                                          "angebote":  {
-                                                          "shop":  "mein-deal.com (Suchtreffer)",
-                                                          "url":  "https://www.mein-deal.com/?p=1730312",
+                                                          "shop":  "Solarek-Energie",
+                                                          "url":  "https://www.google.de/search?q=Comfee+MPPH-09CRN7\u0026udm=28\u0026hl=de\u0026gl=de",
                                                           "titel":  "Comfee MPPH-09CRN7",
-                                                          "preis":  255.49,
-                                                          "versand":  0,
-                                                          "gesamt":  255.49,
-                                                          "zustand":  "unbekannt",
+                                                          "preis":  382.19,
+                                                          "versand":  null,
+                                                          "gesamt":  382.19,
+                                                          "zustand":  "neu",
                                                           "land":  "DE",
-                                                          "quelle":  "suchtreffer",
+                                                          "quelle":  "geprueft",
                                                           "vertrauen":  "unbekannt",
-                                                          "hinweis":  "Websuche 2026-11-26, Datum des Deals unklar, vermutlich älter, nicht geprüft",
+                                                          "hinweis":  "Über Google Shopping, Stand 2026-11-29; Amazon B07KJYD1ZP zurzeit nicht verfügbar",
                                                           "zaehlt":  false,
                                                           "modell":  true
                                                       }
                                      },
                   "p1795000000006":  {
-                                         "datum":  "2026-11-26",
+                                         "datum":  "2026-11-29",
                                          "bestes":  {
-
-                                                    },
-                                         "angebote":  {
-                                                          "shop":  "Solarhandel24 (Suchtreffer)",
-                                                          "url":  "https://www.mydealz.de/magazin/vor-hitzewelle-midea-portasplit-im-top-angebot-hier-gibts-die-mobile-klimaanlage-zum-bestpreis-66557",
-                                                          "titel":  "Midea PortaSplit 3,5 kW",
-                                                          "preis":  999,
-                                                          "versand":  null,
-                                                          "gesamt":  999,
-                                                          "zustand":  "neu",
-                                                          "land":  "DE",
-                                                          "quelle":  "suchtreffer",
-                                                          "vertrauen":  "unbekannt",
-                                                          "hinweis":  "Websuche 2026-11-26, Black-Month-Preis laut Artikel vom 13.11., Shop-Seite nicht geprüft",
-                                                          "zaehlt":  false,
-                                                          "modell":  true
-                                                      }
-                                     },
-                  "p1795000000001":  {
-                                         "datum":  "2026-11-26",
-                                         "bestes":  {
-
-                                                    },
-                                         "angebote":  {
-
-                                                      }
-                                     },
-                  "p1794679305234":  {
-                                         "datum":  "2026-11-26",
-                                         "bestes":  {
-
-                                                    },
-                                         "angebote":  {
-                                                          "shop":  "heise Preisvergleich (Suchtreffer)",
-                                                          "url":  "https://preisvergleich.heise.de/philips-hx7406-02-sonicare-6100-a3321190.html?va=b",
-                                                          "titel":  "Philips HX7406/02 Sonicare 6100",
-                                                          "preis":  99.67,
-                                                          "versand":  null,
-                                                          "gesamt":  99.67,
-                                                          "zustand":  "unbekannt",
-                                                          "land":  "DE",
-                                                          "quelle":  "suchtreffer",
-                                                          "vertrauen":  "unbekannt",
-                                                          "hinweis":  "Websuche 2026-11-26, Spanne ca. 99,67 bis 144 €, Shop und Datum unklar, nicht geprüft",
-                                                          "zaehlt":  false,
-                                                          "modell":  true
-                                                      }
-                                     },
-                  "p1795000000003":  {
-                                         "datum":  "2026-11-26",
-                                         "bestes":  {
-
-                                                    },
-                                         "angebote":  {
-
-                                                      }
-                                     },
-                  "p1794585804932":  {
-                                         "datum":  "2026-11-26",
-                                         "bestes":  {
-                                                        "shop":  "notebooksbilliger (NBB)",
-                                                        "url":  "https://www.billiger.de/products/5576129099-apple-macbook-air-m5-2026-13-6-16-gb-ram-512-gb-ssd-8-core-gpu-silber",
-                                                        "titel":  "MacBook Air 13\" M5 Silber MDH74D/A Apple M5 chip mit 10-core CPU and 8-core GPU, 16GB, 512GB SSD - Silber, kein Netzteil",
-                                                        "preis":  1154,
-                                                        "versand":  7.99,
-                                                        "gesamt":  1161.99,
+                                                        "shop":  "Globus Baumarkt Online-Shop",
+                                                        "url":  "https://www.google.de/search?q=Midea+PortaSplit+3%2C5+kW\u0026udm=28\u0026hl=de\u0026gl=de",
+                                                        "titel":  "Midea PortaSplit mobile Split-Klimaanlage 12000 BTU Heiz-/Kühlfunktion",
+                                                        "preis":  1249,
+                                                        "versand":  0,
+                                                        "gesamt":  1249,
                                                         "zustand":  "neu",
                                                         "land":  "DE",
                                                         "quelle":  "geprueft",
                                                         "vertrauen":  "bekannt",
-                                                        "hinweis":  "Über billiger.de, Stand 2026-11-26, 662 Bewertungen, Farbe Silber, ohne Netzteil; mit Gutschein CLICK2P 1124,00 € (+7,99 Versand)",
+                                                        "hinweis":  "Über Google Shopping, Stand 2026-11-29",
                                                         "zaehlt":  true,
                                                         "modell":  true
                                                     },
                                          "angebote":  [
+                                                          {
+                                                              "shop":  "Globus Baumarkt Online-Shop",
+                                                              "url":  "https://www.google.de/search?q=Midea+PortaSplit+3%2C5+kW\u0026udm=28\u0026hl=de\u0026gl=de",
+                                                              "titel":  "Midea PortaSplit mobile Split-Klimaanlage 12000 BTU Heiz-/Kühlfunktion",
+                                                              "preis":  1249,
+                                                              "versand":  0,
+                                                              "gesamt":  1249,
+                                                              "zustand":  "neu",
+                                                              "land":  "DE",
+                                                              "quelle":  "geprueft",
+                                                              "vertrauen":  "bekannt",
+                                                              "hinweis":  "Über Google Shopping, Stand 2026-11-29",
+                                                              "zaehlt":  true,
+                                                              "modell":  true
+                                                          },
+                                                          {
+                                                              "shop":  "Rbotik",
+                                                              "url":  "https://www.google.de/search?q=Midea+PortaSplit+3%2C5+kW\u0026udm=28\u0026hl=de\u0026gl=de",
+                                                              "titel":  "Midea PortaSplit Mobile Split-Klimaanlage ohne Bohren mit WiFi",
+                                                              "preis":  558.34,
+                                                              "versand":  0,
+                                                              "gesamt":  558.34,
+                                                              "zustand":  "neu",
+                                                              "land":  "",
+                                                              "quelle":  "geprueft",
+                                                              "vertrauen":  "verdacht",
+                                                              "hinweis":  "Weit unter den anderen Preisen, unbekannter Shop; Midea-Fake-Shops sind bekannt. Kein Warnhinweis speziell zu diesem Shop gefunden, Einstufung vorsichtshalber. Nicht kaufen ohne Prüfung",
+                                                              "zaehlt":  false,
+                                                              "modell":  true
+                                                          },
+                                                          {
+                                                              "shop":  "kochmeister",
+                                                              "url":  "https://www.google.de/search?q=Midea+PortaSplit+3%2C5+kW\u0026udm=28\u0026hl=de\u0026gl=de",
+                                                              "titel":  "Midea PortaSplit Mobile Split-Klimaanlage ohne Bohren mit WiFi",
+                                                              "preis":  559.99,
+                                                              "versand":  0,
+                                                              "gesamt":  559.99,
+                                                              "zustand":  "neu",
+                                                              "land":  "",
+                                                              "quelle":  "geprueft",
+                                                              "vertrauen":  "verdacht",
+                                                              "hinweis":  "Weit unter den anderen Preisen, unbekannter Shop; Midea-Fake-Shops sind bekannt. Kein Warnhinweis speziell zu diesem Shop gefunden, Einstufung vorsichtshalber. Nicht kaufen ohne Prüfung",
+                                                              "zaehlt":  false,
+                                                              "modell":  true
+                                                          },
+                                                          {
+                                                              "shop":  "Solarek-Energie",
+                                                              "url":  "https://www.google.de/search?q=Midea+PortaSplit+3%2C5+kW\u0026udm=28\u0026hl=de\u0026gl=de",
+                                                              "titel":  "MIDEA PortaSplit Klimaanlage mobil Weiß Grau für Räume bis 42 m2",
+                                                              "preis":  806.19,
+                                                              "versand":  5.99,
+                                                              "gesamt":  812.18,
+                                                              "zustand":  "neu",
+                                                              "land":  "DE",
+                                                              "quelle":  "geprueft",
+                                                              "vertrauen":  "unbekannt",
+                                                              "hinweis":  "Über Google Shopping, Stand 2026-11-29, Shop nicht geprüft",
+                                                              "zaehlt":  false,
+                                                              "modell":  true
+                                                          },
+                                                          {
+                                                              "shop":  "Lannert Markt",
+                                                              "url":  "https://www.google.de/search?q=Midea+PortaSplit+3%2C5+kW\u0026udm=28\u0026hl=de\u0026gl=de",
+                                                              "titel":  "Midea PortaSplit Klimaanlage 3,5 kW",
+                                                              "preis":  840,
+                                                              "versand":  0,
+                                                              "gesamt":  840,
+                                                              "zustand":  "neu",
+                                                              "land":  "DE",
+                                                              "quelle":  "geprueft",
+                                                              "vertrauen":  "unbekannt",
+                                                              "hinweis":  "Über Google Shopping, Stand 2026-11-29, Shop nicht geprüft",
+                                                              "zaehlt":  false,
+                                                              "modell":  true
+                                                          },
+                                                          {
+                                                              "shop":  "Solarhandel24",
+                                                              "url":  "https://www.google.de/search?q=Midea+PortaSplit+3%2C5+kW\u0026udm=28\u0026hl=de\u0026gl=de",
+                                                              "titel":  "Midea PortaSplit Klimaanlage 3,5 kW | Split-Klimagerät ohne Abluftschlauch",
+                                                              "preis":  999,
+                                                              "versand":  69.00,
+                                                              "gesamt":  1068,
+                                                              "zustand":  "neu",
+                                                              "land":  "DE",
+                                                              "quelle":  "geprueft",
+                                                              "vertrauen":  "unbekannt",
+                                                              "hinweis":  "Über Google Shopping, Stand 2026-11-29, Shopbewertung nicht geprüft",
+                                                              "zaehlt":  false,
+                                                              "modell":  true
+                                                          }
+                                                      ]
+                                     },
+                  "p1795000000001":  {
+                                         "datum":  "2026-11-29",
+                                         "bestes":  {
+
+                                                    },
+                                         "angebote":  [
+                                                          {
+                                                              "shop":  "Amazon.de (Verkäufer HomeMap Store)",
+                                                              "url":  "https://www.amazon.de/dp/B0FNM1BXMH",
+                                                              "titel":  "AMZCHEF Slow Juicer with 158 mm Filling Chute",
+                                                              "preis":  66.49,
+                                                              "versand":  0,
+                                                              "gesamt":  66.49,
+                                                              "zustand":  "neu",
+                                                              "land":  "DE",
+                                                              "quelle":  "geprueft",
+                                                              "vertrauen":  "unbekannt",
+                                                              "hinweis":  "Amazon-Produktseite, Stand 2026-11-29: auf Lager, Drittanbieter HomeMap Store (Verkäuferbewertung nicht geprüft), Produkt 4,3 Sterne / 3.292 Bewertungen, Lieferung 7.12.",
+                                                              "zaehlt":  false,
+                                                              "modell":  true
+                                                          },
+                                                          {
+                                                              "shop":  "eBay DE",
+                                                              "url":  "https://www.google.de/search?q=AMZCHEF+Slow+Juicer+158+mm+Einf%C3%BCllschacht\u0026udm=28\u0026hl=de\u0026gl=de",
+                                                              "titel":  "AMZCHEF Slow Juicer 158 mm Einfüllschacht 2-Liter-Saftbehälter DC-Motor NEU OVP",
+                                                              "preis":  88.46,
+                                                              "versand":  0,
+                                                              "gesamt":  88.46,
+                                                              "zustand":  "neu",
+                                                              "land":  "DE",
+                                                              "quelle":  "geprueft",
+                                                              "vertrauen":  "unbekannt",
+                                                              "hinweis":  "Über Google Shopping, Stand 2026-11-29, Verkäufer unbekannt",
+                                                              "zaehlt":  false,
+                                                              "modell":  true
+                                                          }
+                                                      ]
+                                     },
+                  "p1794679305234":  {
+                                         "datum":  "2026-11-29",
+                                         "bestes":  {
+                                                        "shop":  "OTTO",
+                                                        "url":  "https://www.google.de/search?q=Philips+Sonicare+6100+HX7406%2F02\u0026udm=28\u0026hl=de\u0026gl=de",
+                                                        "titel":  "Philips Sonicare 6100 HX7406/02",
+                                                        "preis":  111.94,
+                                                        "versand":  null,
+                                                        "gesamt":  111.94,
+                                                        "zustand":  "neu",
+                                                        "land":  "DE",
+                                                        "quelle":  "geprueft",
+                                                        "vertrauen":  "bekannt",
+                                                        "hinweis":  "Über Google Shopping, Stand 2026-11-29, Versand und Reiseetui vor Kauf prüfen",
+                                                        "zaehlt":  true,
+                                                        "modell":  true
+                                                    },
+                                         "angebote":  [
+                                                          {
+                                                              "shop":  "OTTO",
+                                                              "url":  "https://www.google.de/search?q=Philips+Sonicare+6100+HX7406%2F02\u0026udm=28\u0026hl=de\u0026gl=de",
+                                                              "titel":  "Philips Sonicare 6100 HX7406/02",
+                                                              "preis":  111.94,
+                                                              "versand":  null,
+                                                              "gesamt":  111.94,
+                                                              "zustand":  "neu",
+                                                              "land":  "DE",
+                                                              "quelle":  "geprueft",
+                                                              "vertrauen":  "bekannt",
+                                                              "hinweis":  "Über Google Shopping, Stand 2026-11-29, Versand und Reiseetui vor Kauf prüfen",
+                                                              "zaehlt":  true,
+                                                              "modell":  true
+                                                          },
+                                                          {
+                                                              "shop":  "saubere-zaehne",
+                                                              "url":  "https://www.google.de/search?q=Philips+Sonicare+6100+HX7406%2F02\u0026udm=28\u0026hl=de\u0026gl=de",
+                                                              "titel":  "Philips Sonicare Next Generation 6100 HX7406/02",
+                                                              "preis":  92.95,
+                                                              "versand":  0,
+                                                              "gesamt":  92.95,
+                                                              "zustand":  "neu",
+                                                              "land":  "DE",
+                                                              "quelle":  "geprueft",
+                                                              "vertrauen":  "unbekannt",
+                                                              "hinweis":  "Über Google Shopping (Anzeige), Stand 2026-11-29, Shop nicht geprüft, Reiseetui nicht genannt",
+                                                              "zaehlt":  false,
+                                                              "modell":  true
+                                                          },
+                                                          {
+                                                              "shop":  "heise Preisvergleich (Suchtreffer)",
+                                                              "url":  "https://preisvergleich.heise.de/philips-hx7406-02-sonicare-6100-a3321190.html?va=b",
+                                                              "titel":  "Philips HX7406/02 Sonicare 6100",
+                                                              "preis":  100.28,
+                                                              "versand":  null,
+                                                              "gesamt":  100.28,
+                                                              "zustand":  "unbekannt",
+                                                              "land":  "DE",
+                                                              "quelle":  "suchtreffer",
+                                                              "vertrauen":  "unbekannt",
+                                                              "hinweis":  "Websuche 2026-11-29, Datum des Preises unklar, nicht geprüft",
+                                                              "zaehlt":  false,
+                                                              "modell":  true
+                                                          },
+                                                          {
+                                                              "shop":  "Amazon.de weitere Anbieter",
+                                                              "url":  "https://www.amazon.de/dp/B0DCGK1Y7X",
+                                                              "titel":  "Philips Sonicare 6100 Electric Toothbrush, Light Blue, Model HX7406/02",
+                                                              "preis":  113.24,
+                                                              "versand":  null,
+                                                              "gesamt":  113.24,
+                                                              "zustand":  "unbekannt",
+                                                              "land":  "DE",
+                                                              "quelle":  "geprueft",
+                                                              "vertrauen":  "unbekannt",
+                                                              "hinweis":  "Amazon-Produktseite, Stand 2026-11-29: kein Hauptangebot, \u002713 options from 113,24 €\u0027, Anbieter und Zustand unklar",
+                                                              "zaehlt":  false,
+                                                              "modell":  true
+                                                          }
+                                                      ]
+                                     },
+                  "p1795000000003":  {
+                                         "datum":  "2026-11-29",
+                                         "bestes":  {
+                                                        "shop":  "Amazon.de",
+                                                        "url":  "https://www.amazon.de/dp/B0D2HP87S2",
+                                                        "titel":  "AMZCHEF Juicer Slow Juicer, With reverse chewing function (Rückwärts-Kau-Funktion, ASIN B0D2HP87S2), orange",
+                                                        "preis":  104.99,
+                                                        "versand":  0,
+                                                        "gesamt":  104.99,
+                                                        "zustand":  "neu",
+                                                        "land":  "DE",
+                                                        "quelle":  "geprueft",
+                                                        "vertrauen":  "bekannt",
+                                                        "hinweis":  "Amazon-Produktseite (englische Ansicht), Stand 2026-11-29: Verkauf und Versand Amazon, 4,4 Sterne / 2.969 Bewertungen, noch 1 Stück",
+                                                        "zaehlt":  true,
+                                                        "modell":  true
+                                                    },
+                                         "angebote":  [
+                                                          {
+                                                              "shop":  "Amazon.de",
+                                                              "url":  "https://www.amazon.de/dp/B0D2HP87S2",
+                                                              "titel":  "AMZCHEF Juicer Slow Juicer, With reverse chewing function (Rückwärts-Kau-Funktion, ASIN B0D2HP87S2), orange",
+                                                              "preis":  104.99,
+                                                              "versand":  0,
+                                                              "gesamt":  104.99,
+                                                              "zustand":  "neu",
+                                                              "land":  "DE",
+                                                              "quelle":  "geprueft",
+                                                              "vertrauen":  "bekannt",
+                                                              "hinweis":  "Amazon-Produktseite (englische Ansicht), Stand 2026-11-29: Verkauf und Versand Amazon, 4,4 Sterne / 2.969 Bewertungen, noch 1 Stück",
+                                                              "zaehlt":  true,
+                                                              "modell":  true
+                                                          },
+                                                          {
+                                                              "shop":  "Amazon.de (andere Variante?)",
+                                                              "url":  "https://www.google.de/search?q=AMZCHEF+Entsafter+Slow+Juicer+R%C3%BCckw%C3%A4rts-Kau-Funktion\u0026udm=28\u0026hl=de\u0026gl=de",
+                                                              "titel":  "AMZCHEF Entsafter Gemüse und Obst Testsieger - Entsafter Slow Juicer mit Rückwärts-Kau-Funktion",
+                                                              "preis":  79.99,
+                                                              "versand":  0,
+                                                              "gesamt":  79.99,
+                                                              "zustand":  "neu",
+                                                              "land":  "DE",
+                                                              "quelle":  "suchtreffer",
+                                                              "vertrauen":  "unbekannt",
+                                                              "hinweis":  "Über Google Shopping, Stand 2026-11-29, evtl. andere Farbe oder anderes Modell als B0D2HP87S2",
+                                                              "zaehlt":  false,
+                                                              "modell":  true
+                                                          },
+                                                          {
+                                                              "shop":  "ManoMano.de",
+                                                              "url":  "https://www.google.de/search?q=AMZCHEF+Entsafter+Slow+Juicer+R%C3%BCckw%C3%A4rts-Kau-Funktion\u0026udm=28\u0026hl=de\u0026gl=de",
+                                                              "titel":  "AMZCHEF Entsafter Gemüse und Obst Entsafter Slow Juicer mit Rückwärts Kau Funktion",
+                                                              "preis":  95.99,
+                                                              "versand":  null,
+                                                              "gesamt":  95.99,
+                                                              "zustand":  "neu",
+                                                              "land":  "DE",
+                                                              "quelle":  "geprueft",
+                                                              "vertrauen":  "unbekannt",
+                                                              "hinweis":  "Über Google Shopping, Stand 2026-11-29, Marktplatz, gleiches Modell nicht sicher",
+                                                              "zaehlt":  false,
+                                                              "modell":  true
+                                                          }
+                                                      ]
+                                     },
+                  "p1794585804932":  {
+                                         "datum":  "2026-11-29",
+                                         "bestes":  {
+                                                        "shop":  "MediaMarkt",
+                                                        "url":  "https://www.google.de/search?q=MacBook+Air+13+Zoll+M5+16+GB+512+GB\u0026udm=28\u0026hl=de\u0026gl=de",
+                                                        "titel":  "APPLE MacBook Air (2026) - 13,6 Zoll Apple M5 16 GB 512 macOS",
+                                                        "preis":  1154,
+                                                        "versand":  0,
+                                                        "gesamt":  1154,
+                                                        "zustand":  "neu",
+                                                        "land":  "DE",
+                                                        "quelle":  "geprueft",
+                                                        "vertrauen":  "bekannt",
+                                                        "hinweis":  "Über Google Shopping, Stand 2026-11-29, Farbe im Titel nicht genannt, vor Kauf prüfen",
+                                                        "zaehlt":  true,
+                                                        "modell":  true
+                                                    },
+                                         "angebote":  [
+                                                          {
+                                                              "shop":  "saturn.de",
+                                                              "url":  "https://www.google.de/search?q=MacBook+Air+13+Zoll+M5+16+GB+512+GB\u0026udm=28\u0026hl=de\u0026gl=de",
+                                                              "titel":  "APPLE MacBook Air (2026) - 13,6 Zoll Apple M5 16 GB 512 macOS",
+                                                              "preis":  1154,
+                                                              "versand":  0,
+                                                              "gesamt":  1154,
+                                                              "zustand":  "neu",
+                                                              "land":  "DE",
+                                                              "quelle":  "geprueft",
+                                                              "vertrauen":  "bekannt",
+                                                              "hinweis":  "Über Google Shopping, Stand 2026-11-29, Farbe im Titel nicht genannt",
+                                                              "zaehlt":  true,
+                                                              "modell":  true
+                                                          },
+                                                          {
+                                                              "shop":  "MediaMarkt",
+                                                              "url":  "https://www.google.de/search?q=MacBook+Air+13+Zoll+M5+16+GB+512+GB\u0026udm=28\u0026hl=de\u0026gl=de",
+                                                              "titel":  "APPLE MacBook Air (2026) - 13,6 Zoll Apple M5 16 GB 512 macOS",
+                                                              "preis":  1154,
+                                                              "versand":  0,
+                                                              "gesamt":  1154,
+                                                              "zustand":  "neu",
+                                                              "land":  "DE",
+                                                              "quelle":  "geprueft",
+                                                              "vertrauen":  "bekannt",
+                                                              "hinweis":  "Über Google Shopping, Stand 2026-11-29, Farbe im Titel nicht genannt, vor Kauf prüfen",
+                                                              "zaehlt":  true,
+                                                              "modell":  true
+                                                          },
+                                                          {
+                                                              "shop":  "amazon.de",
+                                                              "url":  "https://www.billiger.de/products/5576129099-apple-macbook-air-m5-2026-13-6-16-gb-ram-512-gb-ssd-8-core-gpu-silber",
+                                                              "titel":  "Apple 13\" MacBook Air Laptop, M5 Chip mit 10‐Core CPU und 8‐Core GPU: Entwickelt für KI, 13,6\" Liquid Retina Display, 16 GB gemeinsamer Arbeitsspeicher, 512 GB SSD, 12MP Center Stage Kamera; Silber",
+                                                              "preis":  1159,
+                                                              "versand":  0,
+                                                              "gesamt":  1159,
+                                                              "zustand":  "neu",
+                                                              "land":  "DE",
+                                                              "quelle":  "geprueft",
+                                                              "vertrauen":  "bekannt",
+                                                              "hinweis":  "Über billiger.de, Stand 2026-11-29, Silber; Google Shopping zeigt Amazon ab 1.149 € (Titel dort abgeschnitten, Variante unklar)",
+                                                              "zaehlt":  true,
+                                                              "modell":  true
+                                                          },
+                                                          {
+                                                              "shop":  "Coolblue.de",
+                                                              "url":  "https://www.google.de/search?q=MacBook+Air+13+Zoll+M5+16+GB+512+GB\u0026udm=28\u0026hl=de\u0026gl=de",
+                                                              "titel":  "MacBook Air 13\" M5 (10 Core CPU / 8 Core GPU) 16GB/512GB Mitternacht QWERTZ Laptop Apple",
+                                                              "preis":  1159,
+                                                              "versand":  0,
+                                                              "gesamt":  1159,
+                                                              "zustand":  "neu",
+                                                              "land":  "DE",
+                                                              "quelle":  "geprueft",
+                                                              "vertrauen":  "bekannt",
+                                                              "hinweis":  "Über Google Shopping, Stand 2026-11-29, bevorzugte Farbe Mitternacht",
+                                                              "zaehlt":  true,
+                                                              "modell":  true
+                                                          },
                                                           {
                                                               "shop":  "notebooksbilliger (NBB)",
                                                               "url":  "https://www.billiger.de/products/5576129099-apple-macbook-air-m5-2026-13-6-16-gb-ram-512-gb-ssd-8-core-gpu-silber",
@@ -179,52 +620,37 @@
                                                               "land":  "DE",
                                                               "quelle":  "geprueft",
                                                               "vertrauen":  "bekannt",
-                                                              "hinweis":  "Über billiger.de, Stand 2026-11-26, 662 Bewertungen, Farbe Silber, ohne Netzteil; mit Gutschein CLICK2P 1124,00 € (+7,99 Versand)",
+                                                              "hinweis":  "Über billiger.de, Stand 2026-11-29, 662 Bewertungen, Silber, ohne Netzteil; mit Gutschein CLICK2P 1124,00 € (+7,99 Versand)",
                                                               "zaehlt":  true,
                                                               "modell":  true
                                                           },
                                                           {
-                                                              "shop":  "OTTO (Marktplatz)",
-                                                              "url":  "https://www.billiger.de/products/5576129099-apple-macbook-air-m5-2026-13-6-16-gb-ram-512-gb-ssd-8-core-gpu-silber",
-                                                              "titel":  "Apple 13-inch MacBook Air Notebook (Apple M5, 8-Core GPU, 16 GB, 512 GB SSD) silberfarben",
-                                                              "preis":  1200.76,
-                                                              "versand":  0,
-                                                              "gesamt":  1200.76,
-                                                              "zustand":  "neu",
-                                                              "land":  "DE",
-                                                              "quelle":  "geprueft",
-                                                              "vertrauen":  "bekannt",
-                                                              "hinweis":  "Über billiger.de, Stand 2026-11-26, 2.685 Bewertungen, Farbe Silber",
-                                                              "zaehlt":  true,
-                                                              "modell":  true
-                                                          },
-                                                          {
-                                                              "shop":  "voelkner (billiger.de)",
-                                                              "url":  "https://www.billiger.de/products/5576129099-apple-macbook-air-m5-2026-13-6-16-gb-ram-512-gb-ssd-8-core-gpu-silber",
-                                                              "titel":  "Apple MacBook Air 13 (M5, 2026) 34.5 cm (13.6 Zoll) 16 GB RAM 512 GB SSD 10-Core CPU 8-Core GPU Silber MDH74D/A",
-                                                              "preis":  1218.79,
-                                                              "versand":  0,
-                                                              "gesamt":  1218.79,
-                                                              "zustand":  "neu",
-                                                              "land":  "DE",
-                                                              "quelle":  "geprueft",
-                                                              "vertrauen":  "bekannt",
-                                                              "hinweis":  "Über billiger.de, Stand 2026-11-26, 29.945 Bewertungen, Farbe Silber, Preis nur mit voelkner+",
-                                                              "zaehlt":  true,
-                                                              "modell":  true
-                                                          },
-                                                          {
-                                                              "shop":  "Shop unbekannt (billiger.de)",
-                                                              "url":  "https://www.billiger.de/products/5576129099-apple-macbook-air-m5-2026-13-6-16-gb-ram-512-gb-ssd-8-core-gpu-silber",
-                                                              "titel":  "Apple MacBook Air 13\" 2026 M5/16/512GB 10C CPU 8C GPU Silber MDH74D/A",
+                                                              "shop":  "Cyberport",
+                                                              "url":  "https://www.google.de/search?q=MacBook+Air+13+Zoll+M5+16+GB+512+GB\u0026udm=28\u0026hl=de\u0026gl=de",
+                                                              "titel":  "Apple MacBook Air 13\" 2026 M5/16/512GB 10C CPU 8C GPU Mitternacht MDHE4D/A",
                                                               "preis":  1179,
                                                               "versand":  0,
                                                               "gesamt":  1179,
                                                               "zustand":  "neu",
                                                               "land":  "DE",
                                                               "quelle":  "geprueft",
+                                                              "vertrauen":  "bekannt",
+                                                              "hinweis":  "Über Google Shopping, Stand 2026-11-29, bevorzugte Farbe Mitternacht",
+                                                              "zaehlt":  true,
+                                                              "modell":  true
+                                                          },
+                                                          {
+                                                              "shop":  "billiger.de Vorschau Mitternacht",
+                                                              "url":  "https://www.billiger.de/products/5576129099-apple-macbook-air-m5-2026-13-6-16-gb-ram-512-gb-ssd-8-core-gpu-silber",
+                                                              "titel":  "Apple MacBook Air M5 2026 13,6\u0027\u0027 16 GB RAM 512 GB SSD 8-Core GPU Mitternacht",
+                                                              "preis":  1119,
+                                                              "versand":  null,
+                                                              "gesamt":  1119,
+                                                              "zustand":  "neu",
+                                                              "land":  "DE",
+                                                              "quelle":  "suchtreffer",
                                                               "vertrauen":  "unbekannt",
-                                                              "hinweis":  "Über billiger.de, Stand 2026-11-26, Shopname nicht lesbar, 2.138 Bewertungen, Farbe Silber",
+                                                              "hinweis":  "Nur Vorschaukasten \u0027ab 1.119 €\u0027 auf billiger.de, Shop und Gutscheinbedingung nicht geprüft",
                                                               "zaehlt":  false,
                                                               "modell":  true
                                                           }
