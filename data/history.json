@@ -56,6 +56,10 @@
                                              {
                                                  "d":  "2026-12-01",
                                                  "p":  242.95
+                                             },
+                                             {
+                                                 "d":  "2026-12-02",
+                                                 "p":  242.95
                                              }
                                          ],
                    "p1795000000006":  [
@@ -69,6 +73,10 @@
                                           },
                                           {
                                               "d":  "2026-12-01",
+                                              "p":  1138.99
+                                          },
+                                          {
+                                              "d":  "2026-12-02",
                                               "p":  1138.99
                                           }
                                       ],
@@ -84,6 +92,10 @@
                                           {
                                               "d":  "2026-12-01",
                                               "p":  96.43
+                                          },
+                                          {
+                                              "d":  "2026-12-02",
+                                              "p":  96.43
                                           }
                                       ],
                    "p1795000000003":  [
@@ -97,6 +109,10 @@
                                           },
                                           {
                                               "d":  "2026-12-01",
+                                              "p":  104.99
+                                          },
+                                          {
+                                              "d":  "2026-12-02",
                                               "p":  104.99
                                           }
                                       ],
@@ -144,6 +160,10 @@
                                           {
                                               "d":  "2026-12-01",
                                               "p":  1161.99
+                                          },
+                                          {
+                                              "d":  "2026-12-02",
+                                              "p":  1161.99
                                           }
                                       ]
                },
@@ -152,64 +172,64 @@
                },
     "errors":  {
                    "p1795000000001":  {
-                                          "count":  9,
+                                          "count":  10,
                                           "message":  "Kein geprueftes Angebot gefunden",
-                                          "date":  "2026-12-01"
+                                          "date":  "2026-12-02"
                                       },
                    "p1795000000005":  {
-                                          "count":  9,
+                                          "count":  10,
                                           "message":  "Kein geprueftes Angebot gefunden",
-                                          "date":  "2026-12-01"
-                                      },
-                   "p1795000000004":  {
-                                          "count":  9,
-                                          "message":  "Kein geprueftes Angebot gefunden",
-                                          "date":  "2026-12-01"
+                                          "date":  "2026-12-02"
                                       },
                    "p1795000000002":  {
-                                          "count":  9,
+                                          "count":  10,
                                           "message":  "Kein geprueftes Angebot gefunden",
-                                          "date":  "2026-12-01"
+                                          "date":  "2026-12-02"
+                                      },
+                   "p1795000000004":  {
+                                          "count":  10,
+                                          "message":  "Kein geprueftes Angebot gefunden",
+                                          "date":  "2026-12-02"
                                       }
                },
     "ratings":  {
                     "nox-at10-12k-2026":  {
-                                              "label":  "warten",
-                                              "reason":  "Preis liegt oberhalb des mittleren Preises",
+                                              "label":  "ok",
+                                              "reason":  "Preis liegt unter dem mittleren Preis",
                                               "low":  199.9,
-                                              "median":  217.5,
-                                              "days":  14
+                                              "median":  242.95,
+                                              "days":  15
                                           },
                     "p1795000000006":  {
                                            "label":  "sammeln",
-                                           "reason":  "Noch zu wenig eigene Daten (3 von 14 Tagen)",
+                                           "reason":  "Noch zu wenig eigene Daten (4 von 14 Tagen)",
                                            "low":  1138.99,
-                                           "median":  1249,
-                                           "days":  3
+                                           "median":  1138.99,
+                                           "days":  4
                                        },
                     "p1794679305234":  {
                                            "label":  "sammeln",
-                                           "reason":  "Noch zu wenig eigene Daten (3 von 14 Tagen)",
+                                           "reason":  "Noch zu wenig eigene Daten (4 von 14 Tagen)",
                                            "low":  96.43,
-                                           "median":  105,
-                                           "days":  3
+                                           "median":  96.43,
+                                           "days":  4
                                        },
                     "p1795000000003":  {
                                            "label":  "sammeln",
-                                           "reason":  "Noch zu wenig eigene Daten (3 von 14 Tagen)",
+                                           "reason":  "Noch zu wenig eigene Daten (4 von 14 Tagen)",
                                            "low":  104.99,
                                            "median":  104.99,
-                                           "days":  3
+                                           "days":  4
                                        },
                     "p1794585804932":  {
                                            "label":  "sammeln",
-                                           "reason":  "Noch zu wenig eigene Daten (11 von 14 Tagen)",
+                                           "reason":  "Noch zu wenig eigene Daten (12 von 14 Tagen)",
                                            "low":  1149,
                                            "median":  1161.99,
-                                           "days":  11
+                                           "days":  12
                                        }
                 },
-    "updated":  "2026-12-01",
+    "updated":  "2026-12-02",
     "alertsUnsicher":  {
                            "p1795000000001":  66.49
                        }
