@@ -1,537 +1,345 @@
 {
-    "updated":  "2026-12-02",
-    "items":  {
-                  "p1795000000005":  {
-                                         "datum":  "2026-12-02",
-                                         "bestes":  {
-
-                                                    },
-                                         "angebote":  {
-
-                                                      }
-                                     },
-                  "p1795000000002":  {
-                                         "datum":  "2026-12-02",
-                                         "bestes":  {
-
-                                                    },
-                                         "angebote":  {
-                                                          "shop":  "Amazon.de (Verkäufer Fretta-EU)",
-                                                          "url":  "https://www.amazon.de/dp/B0DJ88C13C",
-                                                          "titel":  "Fretta Slow Juicer Juicer Vegetable and Fruit Test Winner Stainless Steel",
-                                                          "preis":  89.99,
-                                                          "versand":  0,
-                                                          "gesamt":  89.99,
-                                                          "zustand":  "neu",
-                                                          "land":  "DE",
-                                                          "quelle":  "geprueft",
-                                                          "vertrauen":  "unbekannt",
-                                                          "hinweis":  "Amazon-Produktseite, Stand 2026-12-02: Verkäufer Fretta-EU (Bewertung nicht geprüft), 870 Bewertungen, noch 12 Stück",
-                                                          "zaehlt":  false,
-                                                          "modell":  true
-                                                      }
-                                     },
-                  "nox-at10-12k-2026":  {
-                                            "datum":  "2026-12-02",
-                                            "bestes":  {
-                                                           "shop":  "Deporvillage",
-                                                           "url":  "https://www.billiger.de/pricelist/5414056167-nox-xtreme-nox-at10-genius-12k-alum-xtrem-2026",
-                                                           "titel":  "Nox AT10 Luxury Genius 12K Alum XTREM 2026 x Agustín Tapia Padel-Schläger",
-                                                           "preis":  242.95,
-                                                           "versand":  0,
-                                                           "gesamt":  242.95,
-                                                           "zustand":  "neu",
-                                                           "land":  "ES",
-                                                           "quelle":  "geprueft",
-                                                           "vertrauen":  "bekannt",
-                                                           "hinweis":  "Über billiger.de, Stand 2026-12-02, 1.233 Bewertungen, einziges Angebot dort",
-                                                           "zaehlt":  true,
-                                                           "modell":  true
-                                                       },
-                                            "angebote":  [
-                                                             {
-                                                                 "shop":  "Deporvillage",
-                                                                 "url":  "https://www.billiger.de/pricelist/5414056167-nox-xtreme-nox-at10-genius-12k-alum-xtrem-2026",
-                                                                 "titel":  "Nox AT10 Luxury Genius 12K Alum XTREM 2026 x Agustín Tapia Padel-Schläger",
-                                                                 "preis":  242.95,
-                                                                 "versand":  0,
-                                                                 "gesamt":  242.95,
-                                                                 "zustand":  "neu",
-                                                                 "land":  "ES",
-                                                                 "quelle":  "geprueft",
-                                                                 "vertrauen":  "bekannt",
-                                                                 "hinweis":  "Über billiger.de, Stand 2026-12-02, 1.233 Bewertungen, einziges Angebot dort",
-                                                                 "zaehlt":  true,
-                                                                 "modell":  true
-                                                             },
-                                                             {
-                                                                 "shop":  "padelshop.com",
-                                                                 "url":  "https://padelshop.com/de/products/nox-at10-genius-12k-alum-xtreme-2026",
-                                                                 "titel":  "NOX AT10 GENIUS 12K ALUM XTREME 2026",
-                                                                 "preis":  314.66,
-                                                                 "versand":  null,
-                                                                 "gesamt":  314.66,
-                                                                 "zustand":  "neu",
-                                                                 "land":  "",
-                                                                 "quelle":  "suchtreffer",
-                                                                 "vertrauen":  "unbekannt",
-                                                                 "hinweis":  "Shopseite 2026-12-02 geöffnet, leitete auf internationale Seite um: 314,66 € (gestern Suchtreffer 209,95 €); Preis für Lieferung nach DE unklar",
-                                                                 "zaehlt":  false,
-                                                                 "modell":  true
-                                                             }
-                                                         ]
-                                        },
-                  "p1795000000004":  {
-                                         "datum":  "2026-12-02",
-                                         "bestes":  {
-
-                                                    },
-                                         "angebote":  [
-                                                          {
-                                                              "shop":  "eBay (Verkäufer salenso-gmbh)",
-                                                              "url":  "https://www.ebay.de/p/27045150819",
-                                                              "titel":  "Comfee MPPH-09CRN7 Monoblock-Klimagerät - Weiß",
-                                                              "preis":  199,
-                                                              "versand":  0,
-                                                              "gesamt":  199,
-                                                              "zustand":  "neu",
-                                                              "land":  "DE",
-                                                              "quelle":  "suchtreffer",
-                                                              "vertrauen":  "unbekannt",
-                                                              "hinweis":  "Suchtreffer vom 2026-12-01, heute nicht erneut geprüft, Datum des Preises unklar",
-                                                              "zaehlt":  false,
-                                                              "modell":  true
-                                                          },
-                                                          {
-                                                              "shop":  "Amazon.de (Amazon Retourenkauf)",
-                                                              "url":  "https://www.amazon.de/dp/B07KJYD1ZP",
-                                                              "titel":  "Comfee MPPH-09CRN7 Mobile Air Conditioner 3-in-1, 9000 BTU, 2.6 kW",
-                                                              "preis":  280.33,
-                                                              "versand":  0,
-                                                              "gesamt":  280.33,
-                                                              "zustand":  "gebraucht",
-                                                              "land":  "DE",
-                                                              "quelle":  "geprueft",
-                                                              "vertrauen":  "bekannt",
-                                                              "hinweis":  "Amazon-Produktseite, Stand 2026-12-02: nur gebraucht (Zustand sehr gut), Amazon Retourenkauf, 1 Stück; Seite zeigt sonst 489 € ohne Neuangebot; Geizhals ohne Angebote",
-                                                              "zaehlt":  false,
-                                                              "modell":  true
-                                                          }
-                                                      ]
-                                     },
-                  "p1795000000006":  {
-                                         "datum":  "2026-12-02",
-                                         "bestes":  {
-                                                        "shop":  "Cyberport",
-                                                        "url":  "https://geizhals.de/midea-comfee-porta-split-a3201826.html",
-                                                        "titel":  "Comfee Midea PortaSplit Klimagerät 12.000 BTU",
-                                                        "preis":  1099,
-                                                        "versand":  39.99,
-                                                        "gesamt":  1138.99,
-                                                        "zustand":  "neu",
-                                                        "land":  "DE",
-                                                        "quelle":  "geprueft",
-                                                        "vertrauen":  "bekannt",
-                                                        "hinweis":  "Über Geizhals, Stand 2026-12-02, Lieferzeit 7-14 Werktage",
-                                                        "zaehlt":  true,
-                                                        "modell":  true
-                                                    },
-                                         "angebote":  [
-                                                          {
-                                                              "shop":  "computeruniverse.net",
-                                                              "url":  "https://geizhals.de/midea-comfee-porta-split-a3201826.html",
-                                                              "titel":  "Comfee Midea PortaSplit Klimagerät 12.000 BTU",
-                                                              "preis":  1099,
-                                                              "versand":  39.99,
-                                                              "gesamt":  1138.99,
-                                                              "zustand":  "neu",
-                                                              "land":  "DE",
-                                                              "quelle":  "geprueft",
-                                                              "vertrauen":  "bekannt",
-                                                              "hinweis":  "Über Geizhals, Stand 2026-12-02, Lieferzeit 7-14 Werktage",
-                                                              "zaehlt":  true,
-                                                              "modell":  true
-                                                          },
-                                                          {
-                                                              "shop":  "Cyberport",
-                                                              "url":  "https://geizhals.de/midea-comfee-porta-split-a3201826.html",
-                                                              "titel":  "Comfee Midea PortaSplit Klimagerät 12.000 BTU",
-                                                              "preis":  1099,
-                                                              "versand":  39.99,
-                                                              "gesamt":  1138.99,
-                                                              "zustand":  "neu",
-                                                              "land":  "DE",
-                                                              "quelle":  "geprueft",
-                                                              "vertrauen":  "bekannt",
-                                                              "hinweis":  "Über Geizhals, Stand 2026-12-02, Lieferzeit 7-14 Werktage",
-                                                              "zaehlt":  true,
-                                                              "modell":  true
-                                                          },
-                                                          {
-                                                              "shop":  "Gamingoase.de",
-                                                              "url":  "https://geizhals.de/midea-comfee-porta-split-a3201826.html",
-                                                              "titel":  "MIDEA PortaSplit mobile Split Klimaanlage 3,5 kW",
-                                                              "preis":  1149,
-                                                              "versand":  44.90,
-                                                              "gesamt":  1193.9,
-                                                              "zustand":  "neu",
-                                                              "land":  "DE",
-                                                              "quelle":  "geprueft",
-                                                              "vertrauen":  "bekannt",
-                                                              "hinweis":  "Über Geizhals, Stand 2026-12-02, 453 Bewertungen 4,6/5",
-                                                              "zaehlt":  true,
-                                                              "modell":  true
-                                                          },
-                                                          {
-                                                              "shop":  "Globus Baumarkt",
-                                                              "url":  "https://geizhals.de/midea-comfee-porta-split-a3201826.html",
-                                                              "titel":  "Midea Comfee PortaSplit Mobile Split-Klimaanlage",
-                                                              "preis":  1249,
-                                                              "versand":  0,
-                                                              "gesamt":  1249,
-                                                              "zustand":  "neu",
-                                                              "land":  "DE",
-                                                              "quelle":  "geprueft",
-                                                              "vertrauen":  "bekannt",
-                                                              "hinweis":  "Über Geizhals, Stand 2026-12-02",
-                                                              "zaehlt":  true,
-                                                              "modell":  true
-                                                          },
-                                                          {
-                                                              "shop":  "Heizung Billiger",
-                                                              "url":  "https://geizhals.de/midea-comfee-porta-split-a3201826.html",
-                                                              "titel":  "Midea Mobiles Split Klimagerät Porta Split R32, 3,5kW",
-                                                              "preis":  1129,
-                                                              "versand":  59.00,
-                                                              "gesamt":  1188,
-                                                              "zustand":  "neu",
-                                                              "land":  "DE",
-                                                              "quelle":  "geprueft",
-                                                              "vertrauen":  "unbekannt",
-                                                              "hinweis":  "Über Geizhals, Stand 2026-12-02, keine Händlerbewertungen",
-                                                              "zaehlt":  false,
-                                                              "modell":  false
-                                                          }
-                                                      ]
-                                     },
-                  "p1795000000001":  {
-                                         "datum":  "2026-12-02",
-                                         "bestes":  {
-
-                                                    },
-                                         "angebote":  {
-                                                          "shop":  "Amazon.de (Verkäufer HomeMap Store)",
-                                                          "url":  "https://www.amazon.de/dp/B0FNM1BXMH",
-                                                          "titel":  "AMZCHEF Slow Juicer with 158 mm Filling Chute",
-                                                          "preis":  79.99,
-                                                          "versand":  0,
-                                                          "gesamt":  79.99,
-                                                          "zustand":  "neu",
-                                                          "land":  "DE",
-                                                          "quelle":  "geprueft",
-                                                          "vertrauen":  "unbekannt",
-                                                          "hinweis":  "Amazon-Produktseite, Stand 2026-12-02: auf Lager, Drittanbieter HomeMap Store (Verkäuferbewertung nicht geprüft), 3.294 Bewertungen",
-                                                          "zaehlt":  false,
-                                                          "modell":  true
-                                                      }
-                                     },
-                  "p1794679305234":  {
-                                         "datum":  "2026-12-02",
-                                         "bestes":  {
-                                                        "shop":  "Amazon.de",
-                                                        "url":  "https://geizhals.de/philips-hx7406-02-sonicare-6100-a3321190.html",
-                                                        "titel":  "Philips HX7406/02 Sonicare 6100",
-                                                        "preis":  96.43,
-                                                        "versand":  0,
-                                                        "gesamt":  96.43,
-                                                        "zustand":  "neu",
-                                                        "land":  "DE",
-                                                        "quelle":  "geprueft",
-                                                        "vertrauen":  "bekannt",
-                                                        "hinweis":  "Über Geizhals, Stand 2026-12-02, auf Lager",
-                                                        "zaehlt":  true,
-                                                        "modell":  true
-                                                    },
-                                         "angebote":  [
-                                                          {
-                                                              "shop":  "Amazon.de",
-                                                              "url":  "https://geizhals.de/philips-hx7406-02-sonicare-6100-a3321190.html",
-                                                              "titel":  "Philips HX7406/02 Sonicare 6100",
-                                                              "preis":  96.43,
-                                                              "versand":  0,
-                                                              "gesamt":  96.43,
-                                                              "zustand":  "neu",
-                                                              "land":  "DE",
-                                                              "quelle":  "geprueft",
-                                                              "vertrauen":  "bekannt",
-                                                              "hinweis":  "Über Geizhals, Stand 2026-12-02, auf Lager",
-                                                              "zaehlt":  true,
-                                                              "modell":  true
-                                                          },
-                                                          {
-                                                              "shop":  "Galaxus.de",
-                                                              "url":  "https://geizhals.de/philips-hx7406-02-sonicare-6100-a3321190.html",
-                                                              "titel":  "Philips HX7406/02 Sonicare 6100",
-                                                              "preis":  100,
-                                                              "versand":  0,
-                                                              "gesamt":  100,
-                                                              "zustand":  "neu",
-                                                              "land":  "DE",
-                                                              "quelle":  "geprueft",
-                                                              "vertrauen":  "bekannt",
-                                                              "hinweis":  "Über Geizhals, Stand 2026-12-02",
-                                                              "zaehlt":  true,
-                                                              "modell":  true
-                                                          },
-                                                          {
-                                                              "shop":  "Proshop.de",
-                                                              "url":  "https://geizhals.de/philips-hx7406-02-sonicare-6100-a3321190.html",
-                                                              "titel":  "Philips HX7406/02 Sonicare 6100",
-                                                              "preis":  96.84,
-                                                              "versand":  5.99,
-                                                              "gesamt":  102.83,
-                                                              "zustand":  "neu",
-                                                              "land":  "DE",
-                                                              "quelle":  "geprueft",
-                                                              "vertrauen":  "bekannt",
-                                                              "hinweis":  "Über Geizhals, Stand 2026-12-02, Lieferzeit 7-10 Werktage, Firmensitz Dänemark",
-                                                              "zaehlt":  true,
-                                                              "modell":  true
-                                                          },
-                                                          {
-                                                              "shop":  "alza.de",
-                                                              "url":  "https://geizhals.de/philips-hx7406-02-sonicare-6100-a3321190.html",
-                                                              "titel":  "Philips HX7406/02 Sonicare 6100",
-                                                              "preis":  127.9,
-                                                              "versand":  4.99,
-                                                              "gesamt":  132.89,
-                                                              "zustand":  "neu",
-                                                              "land":  "DE",
-                                                              "quelle":  "geprueft",
-                                                              "vertrauen":  "bekannt",
-                                                              "hinweis":  "Über Geizhals, Stand 2026-12-02",
-                                                              "zaehlt":  true,
-                                                              "modell":  true
-                                                          },
-                                                          {
-                                                              "shop":  "Philips Personal Health DE",
-                                                              "url":  "https://geizhals.de/philips-hx7406-02-sonicare-6100-a3321190.html",
-                                                              "titel":  "Philips HX7406/02 Sonicare 6100",
-                                                              "preis":  139.99,
-                                                              "versand":  0,
-                                                              "gesamt":  139.99,
-                                                              "zustand":  "neu",
-                                                              "land":  "DE",
-                                                              "quelle":  "geprueft",
-                                                              "vertrauen":  "bekannt",
-                                                              "hinweis":  "Über Geizhals, Stand 2026-12-02",
-                                                              "zaehlt":  true,
-                                                              "modell":  true
-                                                          },
-                                                          {
-                                                              "shop":  "elektro-shop24",
-                                                              "url":  "https://geizhals.de/philips-hx7406-02-sonicare-6100-a3321190.html",
-                                                              "titel":  "Philips HX7406/02 Sonicare 6100 mit Reiseetui",
-                                                              "preis":  98,
-                                                              "versand":  0,
-                                                              "gesamt":  98,
-                                                              "zustand":  "neu",
-                                                              "land":  "DE",
-                                                              "quelle":  "geprueft",
-                                                              "vertrauen":  "unbekannt",
-                                                              "hinweis":  "Über Geizhals, Stand 2026-12-02, via eBay, keine Händlerbewertungen",
-                                                              "zaehlt":  false,
-                                                              "modell":  true
-                                                          },
-                                                          {
-                                                              "shop":  "Notino.de",
-                                                              "url":  "https://geizhals.de/philips-hx7406-02-sonicare-6100-a3321190.html",
-                                                              "titel":  "Philips HX7406/02 Sonicare 6100 mit Reise-Etui",
-                                                              "preis":  140,
-                                                              "versand":  0,
-                                                              "gesamt":  140,
-                                                              "zustand":  "neu",
-                                                              "land":  "DE",
-                                                              "quelle":  "geprueft",
-                                                              "vertrauen":  "unbekannt",
-                                                              "hinweis":  "Über Geizhals, Stand 2026-12-02, Händlerbewertung 1,4/5 (16)",
-                                                              "zaehlt":  false,
-                                                              "modell":  true
-                                                          }
-                                                      ]
-                                     },
-                  "p1795000000003":  {
-                                         "datum":  "2026-12-02",
-                                         "bestes":  {
-                                                        "shop":  "Amazon.de",
-                                                        "url":  "https://www.amazon.de/dp/B0D2HP87S2",
-                                                        "titel":  "AMZCHEF Juicer Slow Juicer, With reverse chewing function (Rückwärts-Kau-Funktion, ASIN B0D2HP87S2), orange",
-                                                        "preis":  104.99,
-                                                        "versand":  0,
-                                                        "gesamt":  104.99,
-                                                        "zustand":  "neu",
-                                                        "land":  "DE",
-                                                        "quelle":  "geprueft",
-                                                        "vertrauen":  "bekannt",
-                                                        "hinweis":  "Amazon-Produktseite, Stand 2026-12-02: Verkauf und Versand Amazon, 2.970 Bewertungen, noch 1 Stück",
-                                                        "zaehlt":  true,
-                                                        "modell":  true
-                                                    },
-                                         "angebote":  {
-                                                          "shop":  "Amazon.de",
-                                                          "url":  "https://www.amazon.de/dp/B0D2HP87S2",
-                                                          "titel":  "AMZCHEF Juicer Slow Juicer, With reverse chewing function (Rückwärts-Kau-Funktion, ASIN B0D2HP87S2), orange",
-                                                          "preis":  104.99,
-                                                          "versand":  0,
-                                                          "gesamt":  104.99,
-                                                          "zustand":  "neu",
-                                                          "land":  "DE",
-                                                          "quelle":  "geprueft",
-                                                          "vertrauen":  "bekannt",
-                                                          "hinweis":  "Amazon-Produktseite, Stand 2026-12-02: Verkauf und Versand Amazon, 2.970 Bewertungen, noch 1 Stück",
-                                                          "zaehlt":  true,
-                                                          "modell":  true
-                                                      }
-                                     },
-                  "p1794585804932":  {
-                                         "datum":  "2026-12-02",
-                                         "bestes":  {
-                                                        "shop":  "notebooksbilliger (NBB)",
-                                                        "url":  "https://www.billiger.de/products/5576129099-apple-macbook-air-m5-2026-13-6-16-gb-ram-512-gb-ssd-8-core-gpu-silber",
-                                                        "titel":  "MacBook Air 13\" M5 Silber MDH74D/A Apple M5 chip mit 10-core CPU and 8-core GPU, 16GB, 512GB SSD - Silber, kein Netzteil",
-                                                        "preis":  1154,
-                                                        "versand":  7.99,
-                                                        "gesamt":  1161.99,
-                                                        "zustand":  "neu",
-                                                        "land":  "DE",
-                                                        "quelle":  "geprueft",
-                                                        "vertrauen":  "bekannt",
-                                                        "hinweis":  "Über billiger.de, Stand 2026-12-02, 662 Bewertungen, Silber, ohne Netzteil; mit Gutschein CLICK2P 1124,00 € (+7,99 Versand)",
-                                                        "zaehlt":  true,
-                                                        "modell":  true
-                                                    },
-                                         "angebote":  [
-                                                          {
-                                                              "shop":  "notebooksbilliger (NBB)",
-                                                              "url":  "https://www.billiger.de/products/5576129099-apple-macbook-air-m5-2026-13-6-16-gb-ram-512-gb-ssd-8-core-gpu-silber",
-                                                              "titel":  "MacBook Air 13\" M5 Silber MDH74D/A Apple M5 chip mit 10-core CPU and 8-core GPU, 16GB, 512GB SSD - Silber, kein Netzteil",
-                                                              "preis":  1154,
-                                                              "versand":  7.99,
-                                                              "gesamt":  1161.99,
-                                                              "zustand":  "neu",
-                                                              "land":  "DE",
-                                                              "quelle":  "geprueft",
-                                                              "vertrauen":  "bekannt",
-                                                              "hinweis":  "Über billiger.de, Stand 2026-12-02, 662 Bewertungen, Silber, ohne Netzteil; mit Gutschein CLICK2P 1124,00 € (+7,99 Versand)",
-                                                              "zaehlt":  true,
-                                                              "modell":  true
-                                                          },
-                                                          {
-                                                              "shop":  "computeruniverse.net",
-                                                              "url":  "https://www.billiger.de/products/5576129099-apple-macbook-air-m5-2026-13-6-16-gb-ram-512-gb-ssd-8-core-gpu-silber",
-                                                              "titel":  "Apple MacBook Air 13\" 2026 M5/16/512GB 10C CPU 8C GPU Silber MDH74D/A",
-                                                              "preis":  1179,
-                                                              "versand":  0,
-                                                              "gesamt":  1179,
-                                                              "zustand":  "neu",
-                                                              "land":  "DE",
-                                                              "quelle":  "geprueft",
-                                                              "vertrauen":  "bekannt",
-                                                              "hinweis":  "Über billiger.de, Stand 2026-12-02, Silber",
-                                                              "zaehlt":  true,
-                                                              "modell":  true
-                                                          },
-                                                          {
-                                                              "shop":  "Cyberport",
-                                                              "url":  "https://www.billiger.de/products/5576129099-apple-macbook-air-m5-2026-13-6-16-gb-ram-512-gb-ssd-8-core-gpu-silber",
-                                                              "titel":  "Apple MacBook Air 13\" 2026 M5/16/512GB 10C CPU 8C GPU Silber MDH74D/A",
-                                                              "preis":  1179,
-                                                              "versand":  0,
-                                                              "gesamt":  1179,
-                                                              "zustand":  "neu",
-                                                              "land":  "DE",
-                                                              "quelle":  "geprueft",
-                                                              "vertrauen":  "bekannt",
-                                                              "hinweis":  "Über billiger.de, Stand 2026-12-02, Silber",
-                                                              "zaehlt":  true,
-                                                              "modell":  true
-                                                          },
-                                                          {
-                                                              "shop":  "amazon.de",
-                                                              "url":  "https://www.billiger.de/products/5576129099-apple-macbook-air-m5-2026-13-6-16-gb-ram-512-gb-ssd-8-core-gpu-silber",
-                                                              "titel":  "Apple 13\" MacBook Air Laptop, M5 Chip mit 10‐Core CPU und 8‐Core GPU, 16 GB gemeinsamer Arbeitsspeicher, 512 GB SSD, 12MP Center Stage Kamera; Silber",
-                                                              "preis":  1179,
-                                                              "versand":  0,
-                                                              "gesamt":  1179,
-                                                              "zustand":  "neu",
-                                                              "land":  "DE",
-                                                              "quelle":  "geprueft",
-                                                              "vertrauen":  "bekannt",
-                                                              "hinweis":  "Über billiger.de, Stand 2026-12-02, Silber",
-                                                              "zaehlt":  true,
-                                                              "modell":  true
-                                                          },
-                                                          {
-                                                              "shop":  "Coolblue",
-                                                              "url":  "https://www.billiger.de/products/5576129099-apple-macbook-air-m5-2026-13-6-16-gb-ram-512-gb-ssd-8-core-gpu-silber",
-                                                              "titel":  "Apple MacBook Air 13\" (2026) M5 (10 CPU / 8 GPU) 16GB/512GB Silber QWERTZ",
-                                                              "preis":  1179,
-                                                              "versand":  0,
-                                                              "gesamt":  1179,
-                                                              "zustand":  "neu",
-                                                              "land":  "DE",
-                                                              "quelle":  "geprueft",
-                                                              "vertrauen":  "bekannt",
-                                                              "hinweis":  "Über billiger.de, Stand 2026-12-02, 5.245 Bewertungen, Silber, neu im Vergleich",
-                                                              "zaehlt":  true,
-                                                              "modell":  true
-                                                          },
-                                                          {
-                                                              "shop":  "Galaxus.de",
-                                                              "url":  "https://www.billiger.de/products/5576129099-apple-macbook-air-m5-2026-13-6-16-gb-ram-512-gb-ssd-8-core-gpu-silber",
-                                                              "titel":  "Apple MacBook Air – 2026 (13.60\", 512 GB, 16 GB, DE, M5), Notebook, Silber",
-                                                              "preis":  1188.06,
-                                                              "versand":  0,
-                                                              "gesamt":  1188.06,
-                                                              "zustand":  "neu",
-                                                              "land":  "DE",
-                                                              "quelle":  "geprueft",
-                                                              "vertrauen":  "bekannt",
-                                                              "hinweis":  "Über billiger.de, Stand 2026-12-02, Silber",
-                                                              "zaehlt":  true,
-                                                              "modell":  true
-                                                          },
-                                                          {
-                                                              "shop":  "voelkner",
-                                                              "url":  "https://www.billiger.de/products/5576129099-apple-macbook-air-m5-2026-13-6-16-gb-ram-512-gb-ssd-8-core-gpu-silber",
-                                                              "titel":  "Apple MacBook Air 13 (M5, 2026) 34.5cm (13.6 Zoll) 16GB RAM 512GB SSD 10-Core CPU 8-Core GPU Silber MDH74D/A",
-                                                              "preis":  1217.47,
-                                                              "versand":  0,
-                                                              "gesamt":  1217.47,
-                                                              "zustand":  "neu",
-                                                              "land":  "DE",
-                                                              "quelle":  "geprueft",
-                                                              "vertrauen":  "bekannt",
-                                                              "hinweis":  "Über billiger.de, Stand 2026-12-02, Silber",
-                                                              "zaehlt":  true,
-                                                              "modell":  true
-                                                          },
-                                                          {
-                                                              "shop":  "OTTO",
-                                                              "url":  "https://www.billiger.de/products/5576129099-apple-macbook-air-m5-2026-13-6-16-gb-ram-512-gb-ssd-8-core-gpu-silber",
-                                                              "titel":  "Apple 13-inch MacBook Air Notebook (34,46 cm/13,6 Zoll, Apple M5, 8-Core GPU, 16 GB, 512 GB SSD) silberfarben 512 GB | 16 GB RAM",
-                                                              "preis":  1220.2,
-                                                              "versand":  0,
-                                                              "gesamt":  1220.2,
-                                                              "zustand":  "neu",
-                                                              "land":  "DE",
-                                                              "quelle":  "geprueft",
-                                                              "vertrauen":  "bekannt",
-                                                              "hinweis":  "Über billiger.de, Stand 2026-12-02, Silber",
-                                                              "zaehlt":  true,
-                                                              "modell":  true
-                                                          }
-                                                      ]
-                                     }
-              }
+  "updated": "2026-12-03",
+  "items": {
+    "p1794679305234": {
+      "datum": "2026-12-03",
+      "bestes": {
+        "shop": "Galaxus.de",
+        "url": "https://geizhals.de/philips-hx7406-02-sonicare-6100-a3321190.html",
+        "titel": "Philips HX7406/02 Sonicare 6100",
+        "preis": 100.0,
+        "versand": 0,
+        "gesamt": 100.0,
+        "zustand": "neu",
+        "land": "DE",
+        "quelle": "geprueft",
+        "vertrauen": "bekannt",
+        "hinweis": "Über Geizhals, Stand 2026-12-03",
+        "zaehlt": true,
+        "modell": true
+      },
+      "angebote": [
+        {
+          "shop": "Galaxus.de",
+          "url": "https://geizhals.de/philips-hx7406-02-sonicare-6100-a3321190.html",
+          "titel": "Philips HX7406/02 Sonicare 6100",
+          "preis": 100.0,
+          "versand": 0,
+          "gesamt": 100.0,
+          "zustand": "neu",
+          "land": "DE",
+          "quelle": "geprueft",
+          "vertrauen": "bekannt",
+          "hinweis": "Über Geizhals, Stand 2026-12-03",
+          "zaehlt": true,
+          "modell": true
+        },
+        {
+          "shop": "Proshop.de",
+          "url": "https://geizhals.de/philips-hx7406-02-sonicare-6100-a3321190.html",
+          "titel": "Philips HX7406/02 Sonicare 6100",
+          "preis": 96.84,
+          "versand": 5.99,
+          "gesamt": 102.83,
+          "zustand": "neu",
+          "land": "DE",
+          "quelle": "geprueft",
+          "vertrauen": "bekannt",
+          "hinweis": "Über Geizhals, Stand 2026-12-03; Amazon (gestern 96,43 €) dort heute nicht gelistet",
+          "zaehlt": true,
+          "modell": true
+        },
+        {
+          "shop": "elektro-shop24",
+          "url": "https://geizhals.de/philips-hx7406-02-sonicare-6100-a3321190.html",
+          "titel": "Philips HX7406/02 Sonicare 6100 mit Reiseetui",
+          "preis": 98.0,
+          "versand": null,
+          "gesamt": 98.0,
+          "zustand": "neu",
+          "land": "DE",
+          "quelle": "geprueft",
+          "vertrauen": "unbekannt",
+          "hinweis": "Über Geizhals, Stand 2026-12-03, via eBay, keine Händlerbewertungen",
+          "zaehlt": false,
+          "modell": true
+        }
+      ]
+    },
+    "nox-at10-12k-2026": {
+      "datum": "2026-12-03",
+      "bestes": {
+        "shop": "DECATHLON",
+        "url": "https://www.billiger.de/pricelist/5414056167-nox-xtreme-nox-at10-genius-12k-alum-xtrem-2026",
+        "titel": "Nox AT10 Genius 12K Alum Xtrem by Agustin Tapia 2026",
+        "preis": 229.95,
+        "versand": 0,
+        "gesamt": 229.95,
+        "zustand": "neu",
+        "land": "DE",
+        "quelle": "geprueft",
+        "vertrauen": "bekannt",
+        "hinweis": "Über billiger.de, Stand 2026-12-03",
+        "zaehlt": true,
+        "modell": true
+      },
+      "angebote": [
+        {
+          "shop": "DECATHLON",
+          "url": "https://www.billiger.de/pricelist/5414056167-nox-xtreme-nox-at10-genius-12k-alum-xtrem-2026",
+          "titel": "Nox AT10 Genius 12K Alum Xtrem by Agustin Tapia 2026",
+          "preis": 229.95,
+          "versand": 0,
+          "gesamt": 229.95,
+          "zustand": "neu",
+          "land": "DE",
+          "quelle": "geprueft",
+          "vertrauen": "bekannt",
+          "hinweis": "Über billiger.de, Stand 2026-12-03",
+          "zaehlt": true,
+          "modell": true
+        },
+        {
+          "shop": "Deporvillage",
+          "url": "https://www.billiger.de/pricelist/5414056167-nox-xtreme-nox-at10-genius-12k-alum-xtrem-2026",
+          "titel": "Nox AT10 Genius 12K Alum Xtrem by Agustin Tapia 2026",
+          "preis": 271.95,
+          "versand": 0,
+          "gesamt": 271.95,
+          "zustand": "neu",
+          "land": "ES",
+          "quelle": "geprueft",
+          "vertrauen": "bekannt",
+          "hinweis": "Über billiger.de, Stand 2026-12-03 (gestern 242,95 €)",
+          "zaehlt": true,
+          "modell": true
+        }
+      ]
+    },
+    "p1795000000004": {
+      "datum": "2026-12-03",
+      "bestes": null,
+      "angebote": {
+        "shop": "Amazon.de (Retourenkauf)",
+        "url": "https://www.amazon.de/dp/B07KJYD1ZP",
+        "titel": "Comfee MPPH-09CRN7 Mobile Air Conditioner 9000 BTU",
+        "preis": 249.99,
+        "versand": 0,
+        "gesamt": 249.99,
+        "zustand": "gebraucht",
+        "land": "DE",
+        "quelle": "geprueft",
+        "vertrauen": "bekannt",
+        "hinweis": "Amazon-Produktseite, Stand 2026-12-03: Neuware nicht verfügbar, nur gebraucht/Retoure (gestern 280,33 €)",
+        "zaehlt": false,
+        "modell": true
+      }
+    },
+    "p1795000000003": {
+      "datum": "2026-12-03",
+      "bestes": {
+        "shop": "Amazon.de",
+        "url": "https://www.amazon.de/dp/B0D2HP87S2",
+        "titel": "AMZCHEF Entsafter Slow Juicer mit Rückwärts-Kau-Funktion",
+        "preis": 104.99,
+        "versand": 0,
+        "gesamt": 104.99,
+        "zustand": "neu",
+        "land": "DE",
+        "quelle": "geprueft",
+        "vertrauen": "bekannt",
+        "hinweis": "Amazon-Produktseite, Stand 2026-12-03, Verkauf und Versand Amazon",
+        "zaehlt": true,
+        "modell": true
+      },
+      "angebote": {
+        "shop": "Amazon.de",
+        "url": "https://www.amazon.de/dp/B0D2HP87S2",
+        "titel": "AMZCHEF Entsafter Slow Juicer mit Rückwärts-Kau-Funktion",
+        "preis": 104.99,
+        "versand": 0,
+        "gesamt": 104.99,
+        "zustand": "neu",
+        "land": "DE",
+        "quelle": "geprueft",
+        "vertrauen": "bekannt",
+        "hinweis": "Amazon-Produktseite, Stand 2026-12-03, Verkauf und Versand Amazon",
+        "zaehlt": true,
+        "modell": true
+      }
+    },
+    "p1795000000006": {
+      "datum": "2026-12-03",
+      "bestes": {
+        "shop": "Gamingoase.de",
+        "url": "https://geizhals.de/midea-comfee-porta-split-a3201826.html",
+        "titel": "MIDEA PortaSplit mobile Split Klimaanlage 3,5 kW",
+        "preis": 1149.0,
+        "versand": 44.9,
+        "gesamt": 1193.9,
+        "zustand": "neu",
+        "land": "DE",
+        "quelle": "geprueft",
+        "vertrauen": "bekannt",
+        "hinweis": "Über Geizhals, Stand 2026-12-03, 453 Bewertungen 4,6/5",
+        "zaehlt": true,
+        "modell": true
+      },
+      "angebote": [
+        {
+          "shop": "Gamingoase.de",
+          "url": "https://geizhals.de/midea-comfee-porta-split-a3201826.html",
+          "titel": "MIDEA PortaSplit mobile Split Klimaanlage 3,5 kW",
+          "preis": 1149.0,
+          "versand": 44.9,
+          "gesamt": 1193.9,
+          "zustand": "neu",
+          "land": "DE",
+          "quelle": "geprueft",
+          "vertrauen": "bekannt",
+          "hinweis": "Über Geizhals, Stand 2026-12-03, 453 Bewertungen 4,6/5",
+          "zaehlt": true,
+          "modell": true
+        },
+        {
+          "shop": "Cyberport",
+          "url": "https://geizhals.de/midea-comfee-porta-split-a3201826.html",
+          "titel": "Comfee Midea PortaSplit Klimagerät",
+          "preis": 1199.0,
+          "versand": 39.99,
+          "gesamt": 1238.99,
+          "zustand": "neu",
+          "land": "DE",
+          "quelle": "geprueft",
+          "vertrauen": "bekannt",
+          "hinweis": "Über Geizhals, Stand 2026-12-03; Shopname bei 1199 € nicht ausgelesen, laut Versand 39,99 € vermutlich Cyberport (gestern 1099 €)",
+          "zaehlt": true,
+          "modell": true
+        },
+        {
+          "shop": "Heizung Billiger",
+          "url": "https://geizhals.de/midea-comfee-porta-split-a3201826.html",
+          "titel": "Midea Mobiles Split Klimagerät Porta Split R32, 3,5kW",
+          "preis": 1129.0,
+          "versand": 59.0,
+          "gesamt": 1188.0,
+          "zustand": "neu",
+          "land": "DE",
+          "quelle": "geprueft",
+          "vertrauen": "unbekannt",
+          "hinweis": "Über Geizhals, Stand 2026-12-03, keine Händlerbewertungen",
+          "zaehlt": false,
+          "modell": false
+        }
+      ]
+    },
+    "p1795000000002": {
+      "datum": "2026-12-03",
+      "bestes": null,
+      "angebote": {
+        "shop": "Amazon.de (Verkäufer Fretta-EU)",
+        "url": "https://www.amazon.de/dp/B0DJ88C13C",
+        "titel": "Fretta Slow Juicer Testsieger Edelstahl",
+        "preis": 89.99,
+        "versand": 0,
+        "gesamt": 89.99,
+        "zustand": "neu",
+        "land": "DE",
+        "quelle": "geprueft",
+        "vertrauen": "unbekannt",
+        "hinweis": "Amazon-Produktseite, Stand 2026-12-03, Verkäufer Fretta-EU (Bewertung nicht geprüft)",
+        "zaehlt": false,
+        "modell": true
+      }
+    },
+    "p1794585804932": {
+      "datum": "2026-12-03",
+      "bestes": {
+        "shop": "notebooksbilliger (NBB)",
+        "url": "https://www.billiger.de/products/5576129099-apple-macbook-air-m5-2026-13-6-16-gb-ram-512-gb-ssd-8-core-gpu-silber",
+        "titel": "MacBook Air 13\" M5 Silber MDH74D/A Apple M5 chip mit 10-core CPU and 8-core GPU, 16GB, 512GB SSD - Silber, kein Netzteil",
+        "preis": 1124.0,
+        "versand": 7.99,
+        "gesamt": 1131.99,
+        "zustand": "neu",
+        "land": "DE",
+        "quelle": "geprueft",
+        "vertrauen": "bekannt",
+        "hinweis": "Über billiger.de, Stand 2026-12-03, Silber, ohne Netzteil, Cyber Week (gestern 1154 €); Mitternacht ab 1119 € laut Farbfilter, Shop nicht ausgelesen",
+        "zaehlt": true,
+        "modell": true
+      },
+      "angebote": [
+        {
+          "shop": "notebooksbilliger (NBB)",
+          "url": "https://www.billiger.de/products/5576129099-apple-macbook-air-m5-2026-13-6-16-gb-ram-512-gb-ssd-8-core-gpu-silber",
+          "titel": "MacBook Air 13\" M5 Silber MDH74D/A Apple M5 chip mit 10-core CPU and 8-core GPU, 16GB, 512GB SSD - Silber, kein Netzteil",
+          "preis": 1124.0,
+          "versand": 7.99,
+          "gesamt": 1131.99,
+          "zustand": "neu",
+          "land": "DE",
+          "quelle": "geprueft",
+          "vertrauen": "bekannt",
+          "hinweis": "Über billiger.de, Stand 2026-12-03, Silber, ohne Netzteil, Cyber Week (gestern 1154 €); Mitternacht ab 1119 € laut Farbfilter, Shop nicht ausgelesen",
+          "zaehlt": true,
+          "modell": true
+        },
+        {
+          "shop": "amazon.de",
+          "url": "https://www.billiger.de/products/5576129099-apple-macbook-air-m5-2026-13-6-16-gb-ram-512-gb-ssd-8-core-gpu-silber",
+          "titel": "Apple 13\" MacBook Air Laptop, M5 Chip, 16 GB, 512 GB SSD; Silber",
+          "preis": 1179.0,
+          "versand": 0,
+          "gesamt": 1179.0,
+          "zustand": "neu",
+          "land": "DE",
+          "quelle": "geprueft",
+          "vertrauen": "bekannt",
+          "hinweis": "Über billiger.de, Stand 2026-12-03, Silber",
+          "zaehlt": true,
+          "modell": true
+        },
+        {
+          "shop": "Coolblue",
+          "url": "https://www.billiger.de/products/5576129099-apple-macbook-air-m5-2026-13-6-16-gb-ram-512-gb-ssd-8-core-gpu-silber",
+          "titel": "Apple MacBook Air 13\" (2026) M5 16GB/512GB Silber QWERTZ",
+          "preis": 1179.0,
+          "versand": 0,
+          "gesamt": 1179.0,
+          "zustand": "neu",
+          "land": "DE",
+          "quelle": "geprueft",
+          "vertrauen": "bekannt",
+          "hinweis": "Über billiger.de, Stand 2026-12-03, Silber",
+          "zaehlt": true,
+          "modell": true
+        }
+      ]
+    },
+    "p1795000000001": {
+      "datum": "2026-12-03",
+      "bestes": null,
+      "angebote": {
+        "shop": "Amazon.de (Verkäufer HomeMap Store)",
+        "url": "https://www.amazon.de/dp/B0FNM1BXMH",
+        "titel": "AMZCHEF Slow Juicer with 158 mm Filling Chute",
+        "preis": 79.99,
+        "versand": 0,
+        "gesamt": 79.99,
+        "zustand": "neu",
+        "land": "DE",
+        "quelle": "geprueft",
+        "vertrauen": "unbekannt",
+        "hinweis": "Amazon-Produktseite, Stand 2026-12-03, Drittanbieter HomeMap Store (Bewertung nicht geprüft)",
+        "zaehlt": false,
+        "modell": true
+      }
+    },
+    "p1795000000005": {
+      "datum": "2026-12-03",
+      "bestes": null,
+      "angebote": null
+    }
+  }
 }
