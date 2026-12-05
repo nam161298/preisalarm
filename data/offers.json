@@ -1,154 +1,27 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "items": {
-    "p1795000000005": {
-      "datum": "2026-12-04",
-      "bestes": null,
-      "angebote": null
-    },
-    "p1795000000004": {
-      "datum": "2026-12-04",
-      "bestes": null,
-      "angebote": null
-    },
     "p1795000000002": {
-      "datum": "2026-12-04",
+      "datum": "2026-12-05",
       "bestes": null,
       "angebote": {
-        "shop": "Amazon.de (Verkäufer Fretta-EU)",
+        "shop": "Amazon (Fretta)",
         "url": "https://www.amazon.de/dp/B0DJ88C13C",
-        "titel": "Fretta Slow Juicer Testsieger Edelstahl",
-        "preis": 89.99,
-        "versand": 0,
-        "gesamt": 89.99,
+        "titel": "Fretta Entsafter Slow Juicer Edelstahl",
+        "preis": 99.99,
+        "versand": null,
+        "gesamt": 99.99,
         "zustand": "neu",
         "land": "DE",
-        "quelle": "geprueft",
+        "quelle": "suchtreffer",
         "vertrauen": "unbekannt",
-        "hinweis": "Amazon-Seite, Stand 2026-12-04, nur noch 1 auf Lager, Verkäufer unbekannt",
+        "hinweis": "Amazon: derzeit nicht verfügbar (Preis angezeigt 99,99 €), Stand 2026-12-05",
         "zaehlt": false,
-        "modell": true
-      }
-    },
-    "p1795000000001": {
-      "datum": "2026-12-04",
-      "bestes": null,
-      "angebote": {
-        "shop": "Amazon.de (Verkäufer HomeMap Store)",
-        "url": "https://www.amazon.de/dp/B0FNM1BXMH",
-        "titel": "AMZCHEF Slow Juicer with 158 mm Filling Chute",
-        "preis": 79.99,
-        "versand": 0,
-        "gesamt": 79.99,
-        "zustand": "neu",
-        "land": "DE",
-        "quelle": "geprueft",
-        "vertrauen": "unbekannt",
-        "hinweis": "Amazon-Seite, Stand 2026-12-04, Marktplatz-Verkäufer unbekannt",
-        "zaehlt": false,
-        "modell": true
-      }
-    },
-    "p1795000000006": {
-      "datum": "2026-12-04",
-      "bestes": {
-        "shop": "computeruniverse.net",
-        "url": "https://geizhals.de/midea-comfee-porta-split-a3201826.html",
-        "titel": "Comfee Midea PortaSplit Klimagerät 12.000 BTU, EEK A++ / A+",
-        "preis": 1099.0,
-        "versand": 39.99,
-        "gesamt": 1138.99,
-        "zustand": "neu",
-        "land": "DE",
-        "quelle": "geprueft",
-        "vertrauen": "bekannt",
-        "hinweis": "Über Geizhals, Stand 2026-12-04; Händlernote nur 2,4 Sterne",
-        "zaehlt": true,
-        "modell": true
-      },
-      "angebote": [
-        {
-          "shop": "computeruniverse.net",
-          "url": "https://geizhals.de/midea-comfee-porta-split-a3201826.html",
-          "titel": "Comfee Midea PortaSplit Klimagerät 12.000 BTU, EEK A++ / A+",
-          "preis": 1099.0,
-          "versand": 39.99,
-          "gesamt": 1138.99,
-          "zustand": "neu",
-          "land": "DE",
-          "quelle": "geprueft",
-          "vertrauen": "bekannt",
-          "hinweis": "Über Geizhals, Stand 2026-12-04; Händlernote nur 2,4 Sterne",
-          "zaehlt": true,
-          "modell": true
-        },
-        {
-          "shop": "Gamingoase.de",
-          "url": "https://geizhals.de/midea-comfee-porta-split-a3201826.html",
-          "titel": "MIDEA PortaSplit mobile Split Klimaanlage 3,5 kW",
-          "preis": 1149.0,
-          "versand": 44.9,
-          "gesamt": 1193.9,
-          "zustand": "neu",
-          "land": "DE",
-          "quelle": "geprueft",
-          "vertrauen": "bekannt",
-          "hinweis": "Über Geizhals, Stand 2026-12-04, 8-15 Werktage",
-          "zaehlt": true,
-          "modell": true
-        },
-        {
-          "shop": "Heizung Billiger",
-          "url": "https://geizhals.de/midea-comfee-porta-split-a3201826.html",
-          "titel": "Midea Mobiles Split Klimagerät Porta Split R32, 3,5kW",
-          "preis": 1129.0,
-          "versand": 59.0,
-          "gesamt": 1188.0,
-          "zustand": "neu",
-          "land": "DE",
-          "quelle": "geprueft",
-          "vertrauen": "unbekannt",
-          "hinweis": "Über Geizhals, Stand 2026-12-04, keine Bewertungen",
-          "zaehlt": false,
-          "modell": false
-        }
-      ]
-    },
-    "p1795000000003": {
-      "datum": "2026-12-04",
-      "bestes": {
-        "shop": "Amazon.de",
-        "url": "https://www.amazon.de/dp/B0D2HP87S2",
-        "titel": "AMZCHEF Entsafter Slow Juicer mit Rückwärts-Kau-Funktion",
-        "preis": 104.99,
-        "versand": 0,
-        "gesamt": 104.99,
-        "zustand": "neu",
-        "land": "DE",
-        "quelle": "geprueft",
-        "vertrauen": "bekannt",
-        "hinweis": "Amazon-Seite, Stand 2026-12-04, nur noch 1 auf Lager",
-        "zaehlt": true,
-        "modell": true
-      },
-      "angebote": {
-        "shop": "Amazon.de",
-        "url": "https://www.amazon.de/dp/B0D2HP87S2",
-        "titel": "AMZCHEF Entsafter Slow Juicer mit Rückwärts-Kau-Funktion",
-        "preis": 104.99,
-        "versand": 0,
-        "gesamt": 104.99,
-        "zustand": "neu",
-        "land": "DE",
-        "quelle": "geprueft",
-        "vertrauen": "bekannt",
-        "hinweis": "Amazon-Seite, Stand 2026-12-04, nur noch 1 auf Lager",
-        "zaehlt": true,
         "modell": true
       }
     },
     "nox-at10-12k-2026": {
-      "datum": "2026-12-04",
+      "datum": "2026-12-05",
       "bestes": {
         "shop": "DECATHLON",
         "url": "https://www.billiger.de/pricelist/5414056167-nox-xtreme-nox-at10-genius-12k-alum-xtrem-by-agustin-tapia-2026",
@@ -160,7 +33,7 @@
         "land": "DE",
         "quelle": "geprueft",
         "vertrauen": "bekannt",
-        "hinweis": "Über billiger.de, Stand 2026-12-04",
+        "hinweis": "Über billiger.de, Stand 2026-12-05",
         "zaehlt": true,
         "modell": true
       },
@@ -176,7 +49,7 @@
           "land": "DE",
           "quelle": "geprueft",
           "vertrauen": "bekannt",
-          "hinweis": "Über billiger.de, Stand 2026-12-04",
+          "hinweis": "Über billiger.de, Stand 2026-12-05",
           "zaehlt": true,
           "modell": true
         },
@@ -191,94 +64,79 @@
           "land": "ES",
           "quelle": "geprueft",
           "vertrauen": "bekannt",
-          "hinweis": "Über billiger.de, Stand 2026-12-04",
+          "hinweis": "Über billiger.de, Stand 2026-12-05",
           "zaehlt": true,
           "modell": true
         }
       ]
     },
-    "p1794679305234": {
-      "datum": "2026-12-04",
+    "p1795000000006": {
+      "datum": "2026-12-05",
       "bestes": {
-        "shop": "Amazon.de",
-        "url": "https://www.amazon.de/dp/B0DCGK1Y7X",
-        "titel": "Philips Sonicare 6100 HX7406/02",
-        "preis": 96.92,
-        "versand": 0,
-        "gesamt": 96.92,
+        "shop": "computeruniverse",
+        "url": "https://geizhals.de/midea-comfee-porta-split-a3201826.html",
+        "titel": "Comfee Midea PortaSplit Klimagerät 12.000 BTU, EEK A++ / A+",
+        "preis": 1099.0,
+        "versand": 39.99,
+        "gesamt": 1138.99,
         "zustand": "neu",
         "land": "DE",
         "quelle": "geprueft",
         "vertrauen": "bekannt",
-        "hinweis": "Über Geizhals, Stand 2026-12-04",
+        "hinweis": "Über Geizhals, Stand 2026-12-05",
         "zaehlt": true,
         "modell": true
       },
       "angebote": [
         {
-          "shop": "Amazon.de",
-          "url": "https://www.amazon.de/dp/B0DCGK1Y7X",
-          "titel": "Philips Sonicare 6100 HX7406/02",
-          "preis": 96.92,
-          "versand": 0,
-          "gesamt": 96.92,
+          "shop": "computeruniverse",
+          "url": "https://geizhals.de/midea-comfee-porta-split-a3201826.html",
+          "titel": "Comfee Midea PortaSplit Klimagerät 12.000 BTU, EEK A++ / A+",
+          "preis": 1099.0,
+          "versand": 39.99,
+          "gesamt": 1138.99,
           "zustand": "neu",
           "land": "DE",
           "quelle": "geprueft",
           "vertrauen": "bekannt",
-          "hinweis": "Über Geizhals, Stand 2026-12-04",
+          "hinweis": "Über Geizhals, Stand 2026-12-05",
           "zaehlt": true,
           "modell": true
         },
         {
-          "shop": "Galaxus.de",
-          "url": "https://geizhals.de/philips-hx7406-02-sonicare-6100-a3321190.html",
-          "titel": "Philips Sonicare HX7406/02",
-          "preis": 100.0,
-          "versand": 0,
-          "gesamt": 100.0,
+          "shop": "Gamingoase.de",
+          "url": "https://geizhals.de/midea-comfee-porta-split-a3201826.html",
+          "titel": "MIDEA PortaSplit mobile Split Klimaanlage 3,5 kW",
+          "preis": 1149.0,
+          "versand": 44.9,
+          "gesamt": 1193.9,
           "zustand": "neu",
           "land": "DE",
           "quelle": "geprueft",
           "vertrauen": "bekannt",
-          "hinweis": "Über Geizhals, Stand 2026-12-04",
+          "hinweis": "Über Geizhals, Stand 2026-12-05, 4,5 Sterne/454 Bewertungen",
           "zaehlt": true,
           "modell": true
         },
         {
-          "shop": "Proshop.de",
-          "url": "https://geizhals.de/philips-hx7406-02-sonicare-6100-a3321190.html",
-          "titel": "Philips HX7406/02 Sonicare 6100",
-          "preis": 96.62,
-          "versand": 5.99,
-          "gesamt": 102.61,
-          "zustand": "neu",
-          "land": "DK",
-          "quelle": "geprueft",
-          "vertrauen": "bekannt",
-          "hinweis": "Über Geizhals, Stand 2026-12-04, Firmensitz Dänemark, 4,3 Sterne/1073 Bewertungen",
-          "zaehlt": true,
-          "modell": true
-        },
-        {
-          "shop": "elektro-shop24",
-          "url": "https://geizhals.de/philips-hx7406-02-sonicare-6100-a3321190.html",
-          "titel": "Philips HX7406/02 Sonicare 6100 mit Reiseetui",
-          "preis": 98.0,
-          "versand": 0,
-          "gesamt": 98.0,
+          "shop": "Cyberport.de",
+          "url": "https://geizhals.de/midea-comfee-porta-split-a3201826.html",
+          "titel": "Comfee Midea PortaSplit Klimagerät 12.000 BTU, EEK A++ / A+",
+          "preis": 1199.0,
+          "versand": 39.99,
+          "gesamt": 1238.99,
           "zustand": "neu",
           "land": "DE",
           "quelle": "geprueft",
-          "vertrauen": "unbekannt",
-          "hinweis": "Über Geizhals (eBay), keine Bewertungen",
-          "zaehlt": false,
+          "vertrauen": "bekannt",
+          "hinweis": "Über Geizhals, Stand 2026-12-05",
+          "zaehlt": true,
           "modell": true
         }
       ]
     },
     "p1794585804932": {
-      "datum": "2026-12-04",
+      "datum": "2026-12-05",
       "bestes": {
         "shop": "notebooksbilliger (NBB)",
         "url": "https://www.billiger.de/products/5576129099-apple-macbook-air-m5-2026-13-6-16-gb-ram-512-gb-ssd-8-core-gpu-silber",
@@ -290,7 +148,7 @@
         "land": "DE",
         "quelle": "geprueft",
         "vertrauen": "bekannt",
-        "hinweis": "Über billiger.de, Stand 2026-12-04, Silber, Cyber Week",
+        "hinweis": "Über billiger.de, Stand 2026-12-05, Silber, Cyber Week; Mitternacht laut Filter ab 1119 €",
         "zaehlt": true,
         "modell": true
       },
@@ -306,7 +164,7 @@
           "land": "DE",
           "quelle": "geprueft",
           "vertrauen": "bekannt",
-          "hinweis": "Über billiger.de, Stand 2026-12-04, Silber, Cyber Week",
+          "hinweis": "Über billiger.de, Stand 2026-12-05, Silber, Cyber Week; Mitternacht laut Filter ab 1119 €",
           "zaehlt": true,
           "modell": true
         },
@@ -321,7 +179,7 @@
           "land": "DE",
           "quelle": "geprueft",
           "vertrauen": "bekannt",
-          "hinweis": "Über billiger.de, Stand 2026-12-04",
+          "hinweis": "Über billiger.de, Stand 2026-12-05",
           "zaehlt": true,
           "modell": true
         },
@@ -336,11 +194,152 @@
           "land": "DE",
           "quelle": "geprueft",
           "vertrauen": "bekannt",
-          "hinweis": "Über billiger.de, Stand 2026-12-04",
+          "hinweis": "Über billiger.de, Stand 2026-12-05",
           "zaehlt": true,
           "modell": true
         }
       ]
+    },
+    "p1794679305234": {
+      "datum": "2026-12-05",
+      "bestes": {
+        "shop": "Amazon.de",
+        "url": "https://www.amazon.de/dp/B0DCGK1Y7X",
+        "titel": "Philips Sonicare 6100 HX7406/02",
+        "preis": 96.62,
+        "versand": 0,
+        "gesamt": 96.62,
+        "zustand": "neu",
+        "land": "DE",
+        "quelle": "geprueft",
+        "vertrauen": "bekannt",
+        "hinweis": "Über Geizhals, Stand 2026-12-05",
+        "zaehlt": true,
+        "modell": true
+      },
+      "angebote": [
+        {
+          "shop": "Amazon.de",
+          "url": "https://www.amazon.de/dp/B0DCGK1Y7X",
+          "titel": "Philips Sonicare 6100 HX7406/02",
+          "preis": 96.62,
+          "versand": 0,
+          "gesamt": 96.62,
+          "zustand": "neu",
+          "land": "DE",
+          "quelle": "geprueft",
+          "vertrauen": "bekannt",
+          "hinweis": "Über Geizhals, Stand 2026-12-05",
+          "zaehlt": true,
+          "modell": true
+        },
+        {
+          "shop": "galaxus",
+          "url": "https://geizhals.de/philips-hx7406-02-sonicare-6100-a3321190.html",
+          "titel": "Philips Sonicare Series 6100 (HX7406/02) Blau",
+          "preis": 99.86,
+          "versand": 0,
+          "gesamt": 99.86,
+          "zustand": "neu",
+          "land": "DE",
+          "quelle": "geprueft",
+          "vertrauen": "bekannt",
+          "hinweis": "Über Geizhals, Stand 2026-12-05",
+          "zaehlt": true,
+          "modell": true
+        },
+        {
+          "shop": "Proshop.de",
+          "url": "https://geizhals.de/philips-hx7406-02-sonicare-6100-a3321190.html",
+          "titel": "Philips HX7406/02 Sonicare 6100",
+          "preis": 96.62,
+          "versand": 5.99,
+          "gesamt": 102.61,
+          "zustand": "neu",
+          "land": "DK",
+          "quelle": "geprueft",
+          "vertrauen": "bekannt",
+          "hinweis": "Über Geizhals, Stand 2026-12-05, Firmensitz Dänemark, 4,3 Sterne/1075 Bewertungen",
+          "zaehlt": true,
+          "modell": true
+        }
+      ]
+    },
+    "p1795000000003": {
+      "datum": "2026-12-05",
+      "bestes": {
+        "shop": "Amazon.de",
+        "url": "https://www.amazon.de/dp/B0D2HP87S2",
+        "titel": "AMZCHEF Entsafter Slow Juicer mit Rückwärts-Kau-Funktion",
+        "preis": 104.99,
+        "versand": 0,
+        "gesamt": 104.99,
+        "zustand": "neu",
+        "land": "DE",
+        "quelle": "geprueft",
+        "vertrauen": "bekannt",
+        "hinweis": "Verkauf und Versand durch Amazon, nur noch 1 auf Lager, Stand 2026-12-05",
+        "zaehlt": true,
+        "modell": true
+      },
+      "angebote": {
+        "shop": "Amazon.de",
+        "url": "https://www.amazon.de/dp/B0D2HP87S2",
+        "titel": "AMZCHEF Entsafter Slow Juicer mit Rückwärts-Kau-Funktion",
+        "preis": 104.99,
+        "versand": 0,
+        "gesamt": 104.99,
+        "zustand": "neu",
+        "land": "DE",
+        "quelle": "geprueft",
+        "vertrauen": "bekannt",
+        "hinweis": "Verkauf und Versand durch Amazon, nur noch 1 auf Lager, Stand 2026-12-05",
+        "zaehlt": true,
+        "modell": true
+      }
+    },
+    "p1795000000005": {
+      "datum": "2026-12-05",
+      "bestes": null,
+      "angebote": {
+        "shop": "Amazon.de",
+        "url": "https://www.amazon.de/dp/B0DXZ45LKG",
+        "titel": "COMFEE Mobile Klimaanlage 4-in-1 12000 BTU",
+        "preis": 499.0,
+        "versand": 0,
+        "gesamt": 499.0,
+        "zustand": "neu",
+        "land": "DE",
+        "quelle": "suchtreffer",
+        "vertrauen": "bekannt",
+        "hinweis": "Lieferzeit laut Amazon 3 bis 7 Monate, Stand 2026-12-05",
+        "zaehlt": false,
+        "modell": true
+      }
+    },
+    "p1795000000001": {
+      "datum": "2026-12-05",
+      "bestes": null,
+      "angebote": {
+        "shop": "Amazon (HomeMap Store)",
+        "url": "https://www.amazon.de/dp/B0FNM1BXMH",
+        "titel": "AMZCHEF Entsafter - Slow Juicer mit 158 mm großem Einfüllschacht",
+        "preis": 79.99,
+        "versand": 0,
+        "gesamt": 79.99,
+        "zustand": "neu",
+        "land": "DE",
+        "quelle": "geprueft",
+        "vertrauen": "unbekannt",
+        "hinweis": "Marktplatz-Verkäufer HomeMap Store, unbekannt; Stand 2026-12-05",
+        "zaehlt": false,
+        "modell": true
+      }
+    },
+    "p1795000000004": {
+      "datum": "2026-12-05",
+      "bestes": null,
+      "angebote": null
     }
   }
 }
