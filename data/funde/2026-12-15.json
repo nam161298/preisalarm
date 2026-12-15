@@ -1,0 +1,12 @@
+{
+  "datum": "2026-12-15",
+  "zeit": "09:00",
+  "lauf": "pc",
+  "produkte": {
+    "nox-at10-12k-2026": {
+      "angebote": [
+        { "shop": "padelshop.com", "url": "https://padelshop.com/de/collections/padelschlager-rundeschlager/products/nox-at10-genius-12k-alum-xtreme-2026", "titel": "NOX AT10 Genius 12K Alum Xtreme 2026", "preis": 209.95, "versand": null, "zustand": "neu", "land": "DE", "quelle": "suchtreffer", "vertrauen": "unbekannt", "hinweis": "Nur Websuche-Snippet vom 15.12. (Angebotspreis 209,95 €), Seite nicht geöffnet, Shop nicht bewertet. Bitte prüfen." }
+      ]
+    }
+  }
+}
